@@ -31510,5 +31510,17 @@
     "weightKg": 74.849,
     "source": "measured",
     "measurementCount": 1
+  },
+  {
+    "date": "2026-11-28",
+    "weightKg": 74.519,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-11-29",
+    "weightKg": 74.19,
+    "source": "measured",
+    "measurementCount": 1
   }
 ]
