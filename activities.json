@@ -1532,8 +1532,8 @@
     "startLat": 57.69,
     "startLng": 11.97,
     "locationName": "Göteborg SE",
-    "weightKg": null,
-    "weightSource": "missing",
+    "weightKg": 74.519,
+    "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
   {
