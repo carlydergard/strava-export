@@ -18,7 +18,7 @@
     "averageRunningCadenceInStepsPerMinute": null,
     "publicDescription": "",
     "privateNote": "Överkropp. Stabilt. Forstf lite konstig känsla i vänster axel, blev bara en chin. Kanske bättre än förra veckan iaf?\r\n\r\nLite hes, p g att bli sjuk?",
-    "perceivedExertion": 3.0,
+    "perceivedExertion": 4.0,
     "calories": 132.0,
     "deviceName": "Garmin Forerunner 955",
     "averageTemp": null,
@@ -64,9 +64,9 @@
     },
     "hasPhotos": false,
     "hasMap": false,
-    "weightKg": null,
-    "weightSource": "missing",
-    "weightMeasurementCount": 0
+    "weightKg": 73.97,
+    "weightSource": "measured",
+    "weightMeasurementCount": 1
   },
   {
     "activityId": "21169592820",
@@ -139,9 +139,9 @@
     "startLat": 57.69,
     "startLng": 11.97,
     "locationName": "Göteborg SE",
-    "weightKg": 74.19,
-    "weightSource": "measured",
-    "weightMeasurementCount": 1
+    "weightKg": 74.519,
+    "weightSource": "averaged",
+    "weightMeasurementCount": 2
   },
   {
     "activityId": "21156195724",
@@ -1676,7 +1676,7 @@
     "startLat": 57.69,
     "startLng": 11.97,
     "locationName": "Göteborg SE",
-    "weightKg": 74.519,
+    "weightKg": 74.684,
     "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
