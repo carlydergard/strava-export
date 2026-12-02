@@ -64,9 +64,9 @@
     },
     "hasPhotos": false,
     "hasMap": false,
-    "weightKg": 73.97,
-    "weightSource": "measured",
-    "weightMeasurementCount": 1
+    "weightKg": 74.41,
+    "weightSource": "averaged",
+    "weightMeasurementCount": 2
   },
   {
     "activityId": "21169592820",
