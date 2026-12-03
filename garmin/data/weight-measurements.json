@@ -68126,6 +68126,65 @@
       ]
     },
     {
+      "summaryDate": "2026-12-02",
+      "numOfWeightEntries": 2,
+      "minWeight": 74419.0,
+      "maxWeight": 74459.0,
+      "latestWeight": {
+        "samplePk": 1796249477758,
+        "date": 1796253059000,
+        "calendarDate": "2026-12-02",
+        "weight": 74459.0,
+        "bmi": 22.0,
+        "bodyFat": 18.2,
+        "bodyWater": 59.7,
+        "boneMass": 4820,
+        "muscleMass": 32099,
+        "physiqueRating": null,
+        "visceralFat": null,
+        "metabolicAge": null,
+        "sourceType": "INDEX_SCALE",
+        "timestampGMT": 1796249459000,
+        "weightDelta": -900.0000000000057
+      },
+      "allWeightMetrics": [
+        {
+          "samplePk": 1796249477758,
+          "date": 1796253059000,
+          "calendarDate": "2026-12-02",
+          "weight": 74459.0,
+          "bmi": 22.0,
+          "bodyFat": 18.2,
+          "bodyWater": 59.7,
+          "boneMass": 4820,
+          "muscleMass": 32099,
+          "physiqueRating": null,
+          "visceralFat": null,
+          "metabolicAge": null,
+          "sourceType": "INDEX_SCALE",
+          "timestampGMT": 1796249459000,
+          "weightDelta": 99.99999999999432
+        },
+        {
+          "samplePk": 1796249231169,
+          "date": 1796252813000,
+          "calendarDate": "2026-12-02",
+          "weight": 74419.0,
+          "bmi": 22.0,
+          "bodyFat": 18.2,
+          "bodyWater": 59.7,
+          "boneMass": 4809,
+          "muscleMass": 32090,
+          "physiqueRating": null,
+          "visceralFat": null,
+          "metabolicAge": null,
+          "sourceType": "INDEX_SCALE",
+          "timestampGMT": 1796249213000,
+          "weightDelta": -1000.0
+        }
+      ]
+    },
+    {
       "summaryDate": "2026-12-01",
       "numOfWeightEntries": 1,
       "minWeight": 75430.0,
