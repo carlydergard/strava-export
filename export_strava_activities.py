@@ -383,6 +383,17 @@ while True:
 
         d = detail.json()
         laps = d.get("laps", [])
+
+        # Strava includes the primary activity photo URLs in the detail
+        # response. Prefer the 600px version, falling back to 100px.
+        photos = d.get("photos") or {}
+        primary_photo = photos.get("primary") or {}
+        photo_urls = primary_photo.get("urls") or {}
+        photo_url = (
+            photo_urls.get("600")
+            or photo_urls.get("100")
+            or next(iter(photo_urls.values()), None)
+        )
         
         entry = {
             "activityId": act_id,
@@ -423,7 +434,8 @@ while True:
                 "private": act.get("private")
             },
 
-            "hasPhotos": act.get("photo_count", 0) > 0,
+            "hasPhotos": bool(photos.get("count") or act.get("photo_count", 0)),
+            "photoUrl": photo_url,
             "hasMap": bool(act.get("map", {}).get("summary_polyline"))
 
         }
@@ -440,7 +452,7 @@ while True:
         
         if is_existing:
             # Preserve downstream enrichment and any additional fields, while
-            # allowing freshly fetched Strava fields to replace old values.
+            # allowing freshly fetched Strava fields to replace stale values.
             existing_index = next(
                 i for i, activity in enumerate(activities)
                 if activity.get("activityId") == act_id
