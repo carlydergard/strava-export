@@ -383,6 +383,8 @@ while True:
 
         d = detail.json()
         laps = d.get("laps", [])
+        activity_map = act.get("map") or d.get("map") or {}
+        summary_polyline = activity_map.get("summary_polyline")
 
         # Strava includes the primary activity photo URLs in the detail
         # response. Prefer the 600px version, falling back to 100px.
@@ -436,7 +438,8 @@ while True:
 
             "hasPhotos": bool(photos.get("count") or act.get("photo_count", 0)),
             "photoUrl": photo_url,
-            "hasMap": bool(act.get("map", {}).get("summary_polyline"))
+            "summaryPolyline": summary_polyline,
+            "hasMap": bool(summary_polyline)
 
         }
 
