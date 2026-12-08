@@ -17,13 +17,13 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: repository-data
-  cancel-in-progress: false
 
 jobs:
   export-weight:
     runs-on: ubuntu-latest
+    concurrency:
+      group: repository-data
+      cancel-in-progress: false
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
