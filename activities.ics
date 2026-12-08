@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261130T113634
 DTEND;TZID=Europe/Stockholm:20261130T120502
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21175197337@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Stabilt. Forstf lite konstig känsla i v
  änster axel\, blev bara en chin. Kanske bättre än förra veckan iaf?\n\
@@ -18,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Kort långpass
 DTSTART;TZID=Europe/Stockholm:20261129T180349
 DTEND;TZID=Europe/Stockholm:20261129T193504
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21169592820@carlydergard
 DESCRIPTION:Private:\nKort långpass. Lugnt pass\, lite citystrides. \n\nG
  ött med lite lugnare vecka! Fick ändå in alla pass\, men de var lite l
@@ -35,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 20x45/15
 DTSTART;TZID=Europe/Stockholm:20261128T165934
 DTEND;TZID=Europe/Stockholm:20261128T172618
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21156195724@carlydergard
 DESCRIPTION:Private:\n20x45/15. X-økt. Sprang på känsla\, pallade inte 
  tänka så mkt. Trött i fötter och huvud efter att ha bakat pepparkakshu
@@ -48,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x8'
 DTSTART;TZID=Europe/Stockholm:20261126T114629
 DTEND;TZID=Europe/Stockholm:20261126T122207
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21130081232@carlydergard
 DESCRIPTION:Private:\n3x8'\, hovedkvalitetsøkt. @12\,6 km/h. Snällare pa
  ss denna vecka\, liten deload. \n\nLöpband på NW Gårda för första gå
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20261125T165745
 DTEND;TZID=Europe/Stockholm:20261125T173307
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21121609973@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nRolig\, aikidopasset. Chill!\n\nStat
  s:\nDistance: 6.04 km\nTime: 35:22\nAvg pace: 5:49 min/km\nAvg HR: 123 bpm
@@ -89,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 6x3’
 DTSTART;TZID=Europe/Stockholm:20261124T175549
 DTEND;TZID=Europe/Stockholm:20261124T182208
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21109742387@carlydergard
 DESCRIPTION:Private:\n6x3’. Støttekvalitetsøkt. Stabilt\, väldigt han
  terbart pass. Mål ca 4:35/km på dragen. \n\nTredje veckan med exakt samm
@@ -106,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261123T123023
 DTEND;TZID=Europe/Stockholm:20261123T125742
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21093776914@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Skippade chins pga fortf ngt dålig kän
  sla i vänster axel?\n\nStats:\nTime: 27:19\nAvg HR: 82 bpm\nElevation gai
@@ -117,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20261122T135405
 DTEND;TZID=Europe/Stockholm:20261122T154146
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21084719232@carlydergard
 DESCRIPTION:Private:\nLångpass. Lugnt\, mål runt 6:00/km men kollade int
  e pace alls. Kallt ute\, kunde inte såsa för mycket! Krispigt och soligt
@@ -130,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 30x45/15
 DTSTART;TZID=Europe/Stockholm:20261121T123942
 DTEND;TZID=Europe/Stockholm:20261121T131349
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21069842291@carlydergard
 DESCRIPTION:Private:\n30x45/15\, X-økt. Mål: ca 4:30/km på dragen\, dvs
   lugnare än förra veckan! Gick bra\, mycket mer kontrollerat än förra 
@@ -148,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x8'
 DTSTART;TZID=Europe/Stockholm:20261119T112950
 DTEND;TZID=Europe/Stockholm:20261119T121539
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21045802282@carlydergard
 DESCRIPTION:Private:\n4x8'\, löpband Omnia. 4:45/km. Stabilt genomfört.\
  n\nFick svar på blodprov från 10 nov\, ferritin 47... På väg åt fel h
@@ -161,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261118T113948
 DTEND;TZID=Europe/Stockholm:20261118T121019
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21032844417@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Extremt kass sömn? Lite tuff dag igår 
  med tidigt ögonläkarbesök\, kort tröskel på lunchen\, aw med the gang
@@ -174,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 6x3'
 DTSTART;TZID=Europe/Stockholm:20261117T113811
 DTEND;TZID=Europe/Stockholm:20261117T120446
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-21019731288@carlydergard
 DESCRIPTION:Private:\n6x3'. Støttekvalitetsøkt. Målfart 4:30/km-4:40/km
  .\n\nStressig dag: Vaknade tidigt\, ögonakuten på morgonen\, inlämning 
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20261115T150022
 DTEND;TZID=Europe/Stockholm:20261115T163550
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20999255946@carlydergard
 DESCRIPTION:Private:\nLångpass. Upptrappningen av distans fortsätter! Ga
  nska seg på slutet. Låg energi? \n\nStel i vänster rumpa/ländrygg på 
@@ -208,7 +208,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 25x45/15
 DTSTART;TZID=Europe/Stockholm:20261114T154614
 DTEND;TZID=Europe/Stockholm:20261114T161626
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20985882794@carlydergard
 DESCRIPTION:Private:\n25x45/15\, X-økt. Hade inte direkt tänkt ut nåt p
  acemål\, kanske lite dumt! Blev nog ett lite overcooked pass\, dvs sprang
@@ -233,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x10’
 DTSTART;TZID=Europe/Stockholm:20261112T112741
 DTEND;TZID=Europe/Stockholm:20261112T121025
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20958442656@carlydergard
 DESCRIPTION:Notes:\n@4:45/km\n\nPrivate:\n3x10’\, hovedkvalitetsøkt. L
  öpband Omnia. Intervallerna på 4:45/km (enl löpbandet) rakt igenom. \n\
@@ -253,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20261111T191950
 DTEND;TZID=Europe/Stockholm:20261111T194424
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20950690108@carlydergard
 DESCRIPTION:Private:\nRolig\, del 2/2: Saknas 2 km i början pga glömde s
  tarta klockan! Störigt. Lade in manuellt här på Strava. \n\nLite seg me
@@ -267,7 +267,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20261111T190800
 DTEND;TZID=Europe/Stockholm:20261111T191900
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20950771080@carlydergard
 DESCRIPTION:Private:\nRolig\, del 1/2. Manuell aktivitet för att få rät
  t veckovolym! Glömde starta klockan… Nedförsbacke ned till Linné\, gi
@@ -279,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 6x3’
 DTSTART;TZID=Europe/Stockholm:20261110T172421
 DTEND;TZID=Europe/Stockholm:20261110T175038
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20935385266@carlydergard
 DESCRIPTION:Private:\nStøttekvalitetsøkt: 6x3’. Stabilt pass! Mål ca 
  4:35/km på dragen. Hög puls första draget sedan ok. Nackdelen med att k
@@ -296,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261109T112959
 DTEND;TZID=Europe/Stockholm:20261109T120107
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20918490521@carlydergard
 DESCRIPTION:Stats:\nTime: 31:08\nAvg HR: 99 bpm\nElevation gain: 0 m\nSuff
  er score: 3
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20261108T104604
 DTEND;TZID=Europe/Stockholm:20261108T120718
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20906360427@carlydergard
 DESCRIPTION:Private:\nDistans/kort långpass. Stabilt pass\, ska börja tr
  appa upp långpasslängden kontrollerat nu. Kallt och grått ute\, höst! 
@@ -324,7 +324,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 20x45/15
 DTSTART;TZID=Europe/Stockholm:20261107T123229
 DTEND;TZID=Europe/Stockholm:20261107T125911
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20893976879@carlydergard
 DESCRIPTION:Private:\n20x45/15. Sprang på känsla\, tog inte i mer än va
  nligt. Blev ganska höga farter! Bra form nu? Får kolla cytl och jämför
@@ -347,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20261105T173608
 DTEND;TZID=Europe/Stockholm:20261105T181553
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20872682547@carlydergard
 DESCRIPTION:Private:\n+6x100m Smart strides. Pigg i början\, segare mot s
  lutet. Stridesen piggade upp!\n\nStats:\nDistance: 6.72 km\nTime: 39:45\nA
@@ -360,7 +360,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261103T113521
 DTEND;TZID=Europe/Stockholm:20261103T120717
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20840872252@carlydergard
 DESCRIPTION:Stats:\nTime: 31:56\nAvg HR: 93 bpm\nElevation gain: 0 m\nSuff
  er score: 3
@@ -370,7 +370,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Finalloppet 2026
 DTSTART;TZID=Europe/Stockholm:20261031T114005
 DTEND;TZID=Europe/Stockholm:20261031T122710
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20802303783@carlydergard
 DESCRIPTION:Notes:\n💭🧀\n\nPrivate:\nFinalloppet 2026. Superbra insat
  s! Kändes stabilt hela vägen. Målet var pers\, med brasklappen att det 
@@ -395,7 +395,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Shakeout
 DTSTART;TZID=Europe/Stockholm:20261030T171036
 DTEND;TZID=Europe/Stockholm:20261030T172511
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20793079185@carlydergard
 DESCRIPTION:Stats:\nDistance: 2.64 km\nTime: 14:35\nAvg pace: 5:31 min/km\
  nAvg HR: 143 bpm\nElevation gain: 30 m\nSuffer score: 4
@@ -406,7 +406,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x5’
 DTSTART;TZID=Europe/Stockholm:20261028T165250
 DTEND;TZID=Europe/Stockholm:20261028T171526
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20766948105@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\n3x5’. Lugn støttekvalitetsøkt\, 
  formtoppning inför finalloppet på lördag. Skulle eg kört igår men fic
@@ -421,7 +421,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261026T113505
 DTEND;TZID=Europe/Stockholm:20261026T120640
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20735843640@carlydergard
 DESCRIPTION:Private:\nÖverkropp. 365 reps pull ups i år\, mål klarat!\n
  \nStats:\nTime: 31:35\nAvg HR: 91 bpm\nElevation gain: 0 m\nSuffer score: 
@@ -432,7 +432,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20261025T164148
 DTEND;TZID=Europe/Stockholm:20261025T173253
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20728455994@carlydergard
 DESCRIPTION:Private:\nRolig. Såsigt!\n\nStats:\nDistance: 7.89 km\nTime: 
  51:05\nAvg pace: 6:29 min/km\nAvg HR: 136 bpm\nElevation gain: 192 m\nSuff
@@ -444,7 +444,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Hittaut med Märta
 DTSTART;TZID=Europe/Stockholm:20261025T153729
 DTEND;TZID=Europe/Stockholm:20261025T155054
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20727105451@carlydergard
 DESCRIPTION:Stats:\nDistance: 1.54 km\nTime: 13:25\nAvg pace: 8:14 min/km\
  nAvg HR: 131 bpm\nElevation gain: 43 m\nSuffer score: 2
@@ -455,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Backe: 6xMossenbacken
 DTSTART;TZID=Europe/Stockholm:20261024T175614
 DTEND;TZID=Europe/Stockholm:20261024T182132
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20715340415@carlydergard
 DESCRIPTION:Private:\nX-økt\, Backe: 6xMossenbacken. Tanken var 6x45s men
   Mossenbacken var visst lite kort! Eller så var jag för snabb? Bra speci
@@ -471,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x8’
 DTSTART;TZID=Europe/Stockholm:20261022T190704
 DTEND;TZID=Europe/Stockholm:20261022T195639
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20691426664@carlydergard
 DESCRIPTION:Private:\n4x8’\, hovedkvalitetsøkt. Mål ca 4:44/km\, men s
  prang runt Mossen för att vara lite specifik mot Finalloppet. Kuperad run
@@ -496,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 5x5’
 DTSTART;TZID=Europe/Stockholm:20261020T192356
 DTEND;TZID=Europe/Stockholm:20261020T195653
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20664491441@carlydergard
 DESCRIPTION:Notes:\n🌧️🥶\n\nPrivate:\n5x5’\, støttekvalitetsøkt
  . Mål 4:37/km\, landade på 4:39. Close enough! Bra känsla\, pigga ben! 
@@ -516,7 +516,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261019T120401
 DTEND;TZID=Europe/Stockholm:20261019T123137
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20647119732@carlydergard
 DESCRIPTION:Private:\nÖverkropp\, Omnia. 💪\n\nStats:\nTime: 27:36\nAvg
   HR: 95 bpm\nElevation gain: 0 m\nSuffer score: 2
@@ -526,7 +526,7 @@ BEGIN:VEVENT
 SUMMARY:🚶 Med Märta och Elli
 DTSTART;TZID=Europe/Stockholm:20261018T103727
 DTEND;TZID=Europe/Stockholm:20261018T125047
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20633549411@carlydergard
 DESCRIPTION:Private:\nElli 37! 🎂\n\nStats:\nDistance: 5.53 km\nTime: 2:
  13:20\nAvg pace: 18:08 min/km\nAvg HR: 75 bpm\nElevation gain: 120 m\nSuff
@@ -538,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20261017T123602
 DTEND;TZID=Europe/Stockholm:20261017T135335
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20620368913@carlydergard
 DESCRIPTION:Private:\nDistans. I Änggårdsbergen för att vänja kroppen 
  vid terräng inför finallopet! Ganska seg kropp? Kunde tagit det ännu lu
@@ -551,7 +551,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 UV med Märta
 DTSTART;TZID=Europe/Stockholm:20261017T120146
 DTEND;TZID=Europe/Stockholm:20261017T121812
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20619079806@carlydergard
 DESCRIPTION:Private:\nUV med Märta. Lite paus på slutet för märta tram
  pade snett på en trottoarkant\, men det gick bra!\n\nStats:\nDistance: 1.
@@ -564,7 +564,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Backe: 6x45s
 DTSTART;TZID=Europe/Stockholm:20261016T111943
 DTEND;TZID=Europe/Stockholm:20261016T115912
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20606265278@carlydergard
 DESCRIPTION:Notes:\n🦭\n\nPrivate:\nBacke: 6x45s. X-økt. Snällt pass f
  ör att känna på kroppen efter Göteborg HM. Började lugnt\, lite progr
@@ -580,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20261013T170240
 DTEND;TZID=Europe/Stockholm:20261013T173234
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20569225342@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Efter jobb\, innan aw hos norell.\n\nSta
  ts:\nTime: 29:54\nAvg HR: 100 bpm\nElevation gain: 0 m\nSuffer score: 3
@@ -590,7 +590,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Göteborg halvmarathon
 DTSTART;TZID=Europe/Stockholm:20261010T104012
 DTEND;TZID=Europe/Stockholm:20261010T122009
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20525749917@carlydergard
 DESCRIPTION:Notes:\n01:39:44\n\nPrivate:\nGöteborg (halv)marathon 2026. O
  fficiell tid: 01:39:44\n\nOklar form\, hade bestämt att gå ut i 4:45/km 
@@ -634,7 +634,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Shakeout
 DTSTART;TZID=Europe/Stockholm:20261009T174340
 DTEND;TZID=Europe/Stockholm:20261009T180058
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20517034902@carlydergard
 DESCRIPTION:Private:\nShakeout. Målet var lugn runda men att springa nedf
  ör Kolonigatan 2 ggr. Första gången något långsammare än HMP\, andra
@@ -651,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x5’
 DTSTART;TZID=Europe/Stockholm:20261006T180830
 DTEND;TZID=Europe/Stockholm:20261006T184000
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20476854809@carlydergard
 DESCRIPTION:Private:\n3x5’. Lugnt passd inför HM på lördag! \n\nAlpha
  flys på fötterna. Inte lika bra som adidas superskor? Känns inte bra me
@@ -665,7 +665,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20261004T144247
 DTEND;TZID=Europe/Stockholm:20261004T154326
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20448232065@carlydergard
 DESCRIPTION:Notes:\n+8x45/15\n\nPrivate:\n8 km rolig +8*45/15. Seg första
   8km\, fräsch och pigg under 45-orna. Idk!\n\nStats:\nDistance: 10.27 km\
@@ -678,7 +678,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Hittaut med Märta
 DTSTART;TZID=Europe/Stockholm:20261003T154845
 DTEND;TZID=Europe/Stockholm:20261003T161508
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20434195768@carlydergard
 DESCRIPTION:Notes:\n👩🏼🧭👨🏼\n\nPrivate:\nHittaut med Märta\,
   3 kontroller. Trevligt!\n\nStats:\nDistance: 2.42 km\nTime: 26:23\nAvg pa
@@ -690,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x8’
 DTSTART;TZID=Europe/Stockholm:20261002T112252
 DTEND;TZID=Europe/Stockholm:20261002T121643
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20417762338@carlydergard
 DESCRIPTION:Notes:\n🫜\n\nPrivate:\n4x8’\, mål 4:35-4:40/km. "Sista h
  årda passet" innan Göteborg (halv)marathon. Skulle eg ha kört igår men
@@ -716,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260930T180929
 DTEND;TZID=Europe/Stockholm:20260930T183756
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20395623003@carlydergard
 DESCRIPTION:Private:\nÖverkropp.\n\nStats:\nTime: 28:27\nAvg HR: 93 bpm\n
  Elevation gain: 0 m\nSuffer score: 2
@@ -726,7 +726,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 5x5’
 DTSTART;TZID=Europe/Stockholm:20260929T183814
 DTEND;TZID=Europe/Stockholm:20260929T191725
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20381507337@carlydergard
 DESCRIPTION:Private:\n5x5’. Mål 4:40-4:45. Landade på 4:40 i snitt. F
  örsta långsammast (4:45/km)\, helt enl plan. \n\nÄntligen stark känsla
@@ -749,7 +749,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med Märta
 DTSTART;TZID=Europe/Stockholm:20260927T164452
 DTEND;TZID=Europe/Stockholm:20260927T165617
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20353194970@carlydergard
 DESCRIPTION:Private:\nMed Märta. Lite längre än förra veckan\, typ sam
  ma fart 💪\n\nStats:\nDistance: 1.47 km\nTime: 11:25\nAvg pace: 7:47 min
@@ -761,7 +761,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med Attila
 DTSTART;TZID=Europe/Stockholm:20260927T155551
 DTEND;TZID=Europe/Stockholm:20260927T164124
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20352922033@carlydergard
 DESCRIPTION:Notes:\n💬\n\nPrivate:\nMed Attila. Attilas Änggårdsbergen
  -runda! Lugnt socialt pass\, sprang och snackade hela vägen med undantag 
@@ -780,7 +780,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260926T112557
 DTEND;TZID=Europe/Stockholm:20260926T131924
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20335465772@carlydergard
 DESCRIPTION:Notes:\n+3km fartökning\n\nPrivate:\nLångpass\, 19 km varav 
  3km @HMP. Fartökningen kändes bra\, men farten blev ganska långsam (4:5
@@ -800,7 +800,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x10’
 DTSTART;TZID=Europe/Stockholm:20260924T165629
 DTEND;TZID=Europe/Stockholm:20260924T174702
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20312178128@carlydergard
 DESCRIPTION:Notes:\n((((🫀))))\n\nPrivate:\n3x10’. Oklar känsla! Fort
  f förkylning som hänger i? Målet var 4:48/km\, klarade TYP det map clim
@@ -819,7 +819,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20260923T165502
 DTEND;TZID=Europe/Stockholm:20260923T173803
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20298107315@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nRolig\, 40min. Aikidopasset. Fortf l
  ite seg efter förkylningen men låg puls för det mesta iaf\, ökade lite
@@ -844,7 +844,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x6’
 DTSTART;TZID=Europe/Stockholm:20260922T173610
 DTEND;TZID=Europe/Stockholm:20260922T180959
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20283735005@carlydergard
 DESCRIPTION:Notes:\n🤧🤬\n\nPrivate:\n4x6’. Planen var eg 5 reps men
   kortade pga kändes tungt efter förra veckans förkylning! \n\nSÅ segt 
@@ -872,7 +872,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260921T115445
 DTEND;TZID=Europe/Stockholm:20260921T122336
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20265210938@carlydergard
 DESCRIPTION:Stats:\nTime: 28:51\nAvg HR: 90 bpm\nElevation gain: 0 m\nSuff
  er score: 2
@@ -882,7 +882,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med Märta
 DTSTART;TZID=Europe/Stockholm:20260920T173710
 DTEND;TZID=Europe/Stockholm:20260920T174642
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20257332415@carlydergard
 DESCRIPTION:Notes:\nInspirerade av HM-världsmästaren!\n\nPrivate:\nMed M
  ärta! Rekord runt egnhamesvägen för Märta. Mycket på grund av: Inga g
@@ -897,7 +897,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260919T100732
 DTEND;TZID=Europe/Stockholm:20260919T115541
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20237957428@carlydergard
 DESCRIPTION:Notes:\n🫒\n\nPrivate:\nLångpass. Comeback efter förkylnin
  g. Hade tänkt jogga igår men kände att det var bättre att satsa på et
@@ -915,7 +915,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260917T114459
 DTEND;TZID=Europe/Stockholm:20260917T121506
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20211469862@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Lite alternativa övningar pga skivstän
  ger upptagna. Händer ganska sällan på Omnia ändå!\n\nStats:\nTime: 30
@@ -926,7 +926,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x10’
 DTSTART;TZID=Europe/Stockholm:20260910T173807
 DTEND;TZID=Europe/Stockholm:20260910T183009
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20118912095@carlydergard
 DESCRIPTION:Private:\nHovedkvalitetsøkt 3x10’. Mål 4:44-4:47/km. Klara
  de det bra trots lite motvind (andra) och uppförsbacke (sista). \n\n”Gu
@@ -943,7 +943,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 5x6’
 DTSTART;TZID=Europe/Stockholm:20260908T172227
 DTEND;TZID=Europe/Stockholm:20260908T180417
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20090058079@carlydergard
 DESCRIPTION:Notes:\n🌧️\n\nPrivate:\n5x6’\, mål >4:42/km\, dvs INTE
   för snabbt. Blev ett riktigt toppenpass! Farten kändes enkel att hålla
@@ -964,7 +964,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260907T113139
 DTEND;TZID=Europe/Stockholm:20260907T115835
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20071900814@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Effektivt pass! Blev lite utfall på slu
  tet också…\n\n=== Strengthlog ===\nExporterat från Strengthlog:\n\nÖv
@@ -979,7 +979,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260906T102809
 DTEND;TZID=Europe/Stockholm:20260906T121706
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20058639804@carlydergard
 DESCRIPTION:Notes:\n🥐☕️🤮\n\nPrivate:\nLångpass. Tog det lugnt\,
   men ändå jobbigare än väntat? Soligt\, varmt och blåsigt. Ganska slu
@@ -996,7 +996,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 20x45/15
 DTSTART;TZID=Europe/Stockholm:20260905T104805
 DTEND;TZID=Europe/Stockholm:20260905T112159
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20043584624@carlydergard
 DESCRIPTION:Notes:\n📈\n\nPrivate:\nX-økt: 20x45/15. Progressiv fart. T
  anken var att börja i typ 4:30/km sen gå ned mot 4:10/km kanske. Ganska 
@@ -1017,7 +1017,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x10’
 DTSTART;TZID=Europe/Stockholm:20260903T163929
 DTEND;TZID=Europe/Stockholm:20260903T172157
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20021383174@carlydergard
 DESCRIPTION:Private:\n3x10’\, hovedkvalitetsøkt. Ösregn ute\, blev lö
  pband på Omnia. Tempo: 12\,6km/h dvs 4:45/km rakt igenom. \n\nGanska lago
@@ -1042,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20260902T164416
 DTEND;TZID=Europe/Stockholm:20260902T173052
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-20007027117@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\n40-60 min rolig. Stressad pga jobb\,
   jogg\, aikidolämning och brf-möte. Känns bättre efter spring!\n\nStat
@@ -1055,7 +1055,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x6’
 DTSTART;TZID=Europe/Stockholm:20260901T200734
 DTEND;TZID=Europe/Stockholm:20260901T204023
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19994976669@carlydergard
 DESCRIPTION:Notes:\n💪\n\nPrivate:\nStøttekvalitetsøkt: 4x6’. Mål 4
  :42/km. Landade på 4:33/km i snitt. \n\nVamos! Riktigt stark. Kändes int
@@ -1072,7 +1072,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Helkropp baslyft
 DTSTART;TZID=Europe/Stockholm:20260831T115002
 DTEND;TZID=Europe/Stockholm:20260831T123328
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19974807753@carlydergard
 DESCRIPTION:Private:\nHelkropp baslyft\, aka G5 light. Något geléaktiga 
  armar från Mölndal Open Water igår...\n\n=== Strengthlog ===\nExportera
@@ -1087,7 +1087,7 @@ BEGIN:VEVENT
 SUMMARY:🏊 Mölndal Open Water 1km
 DTSTART;TZID=Europe/Stockholm:20260830T111006
 DTEND;TZID=Europe/Stockholm:20260830T113518
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19960546273@carlydergard
 DESCRIPTION:Notes:\n🏊‍♂️🌧️\n\nPrivate:\nMölndal Open Water.
   Målet var eg att gå för sub 20 men var nog inte så realistiskt! Kämp
@@ -1106,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260829T110500
 DTEND;TZID=Europe/Stockholm:20260829T125238
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19947575372@carlydergard
 DESCRIPTION:Notes:\nInkl. 10x45/15\n\n☔️\n\nPrivate:\nLångpass inkl. 
  10x45/15. Seg i början! Kändes bättre efter typ 6 km och en umara-gel. 
@@ -1121,7 +1121,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x8’
 DTSTART;TZID=Europe/Stockholm:20260827T114216
 DTEND;TZID=Europe/Stockholm:20260827T123222
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19920412775@carlydergard
 DESCRIPTION:Notes:\n☀️💭🍻\n\nPrivate:\nHovedkvalitetsøkt\, 4x8
  ’. Mål ca 4:42-4:44/km. Landade på 4:53/4:45/4:44/4:46\, dvs 4:47 i sn
@@ -1143,7 +1143,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20260826T164444
 DTEND;TZID=Europe/Stockholm:20260826T172735
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19909739196@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nRolig. Aikidopasset tillbaks för te
  rminen! \n\nSJUK träningsvärk från i förrgår. Superstela ben. Släppt
@@ -1157,7 +1157,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 10x3’
 DTSTART;TZID=Europe/Stockholm:20260825T192011
 DTEND;TZID=Europe/Stockholm:20260825T201209
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19897135935@carlydergard
 DESCRIPTION:Private:\n10x3’\, støttekvalitetsøkt. Mål 4:37/km på int
  ervallerna. 3 minuter är längre intervall än man tänker? Klarade att h
@@ -1174,7 +1174,7 @@ BEGIN:VEVENT
 SUMMARY:🏊 Sisjön OW
 DTSTART;TZID=Europe/Stockholm:20260824T180240
 DTEND;TZID=Europe/Stockholm:20260824T181936
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19880232976@carlydergard
 DESCRIPTION:Notes:\n🏊‍♂️\n\nPrivate:\nSisjön OW. Stark och stabi
  l!\n\nStats:\nDistance: 0.67 km\nTime: 16:56\nAvg pace: 21:20 min/km\nAvg 
@@ -1186,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Helkropp baslyft
 DTSTART;TZID=Europe/Stockholm:20260824T113046
 DTEND;TZID=Europe/Stockholm:20260824T120444
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19875560090@carlydergard
 DESCRIPTION:Private:\nHelkropp baslyft\, G5 light. Svag efter semesteruppe
  håll 😒\n\n=== Strengthlog ===\nExporterat från Strengthlog:\n\nGolden
@@ -1200,7 +1200,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20260823T195644
 DTEND;TZID=Europe/Stockholm:20260823T202324
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19869410429@carlydergard
 DESCRIPTION:Private:\nPlanen idag var egentligen långpass men var helt en
  kelt för trött! Motiverade mig att öht gå ut såhär: Lyssna på podd 
@@ -1221,7 +1221,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Fartlek
 DTSTART;TZID=Europe/Stockholm:20260822T170642
 DTEND;TZID=Europe/Stockholm:20260822T175429
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19853035024@carlydergard
 DESCRIPTION:Notes:\n🟩\n\nPrivate:\nFartlek\, X-økt. Gröna slingan. Bl
  ev lite ouppstyrt pass\, osäker på hur slingan var. Fick ta det på upps
@@ -1238,7 +1238,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x10’
 DTSTART;TZID=Europe/Stockholm:20260820T174510
 DTEND;TZID=Europe/Stockholm:20260820T184310
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19826030346@carlydergard
 DESCRIPTION:Private:\nHovedkvalitetsøkt 3x10’. Mål: 4:44-4:47. \n\nFö
  rsta intervallen: Ganska lätt\, 4:44/km\nAndra intervallen: Lite jobbig\,
@@ -1257,7 +1257,7 @@ BEGIN:VEVENT
 SUMMARY:🏊 Sisjön OW
 DTSTART;TZID=Europe/Stockholm:20260817T183115
 DTEND;TZID=Europe/Stockholm:20260817T184837
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19781994991@carlydergard
 DESCRIPTION:Private:\nSisjön OW. Gött pass! Soligt och vindstilla. \n\nF
  unkade bra trots att jag bara ätit ”slät mat” hela dagen… 🤷‍
@@ -1270,7 +1270,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260816T120827
 DTEND;TZID=Europe/Stockholm:20260816T140123
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19765577607@carlydergard
 DESCRIPTION:Private:\nLångpass. Varmt! Tidspress för att hinna duscha in
  nan cirkus… Ok kropp\, lite sega ben efter backe igår\, lite seg överk
@@ -1284,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Backe: 10x200m
 DTSTART;TZID=Europe/Stockholm:20260815T150925
 DTEND;TZID=Europe/Stockholm:20260815T155021
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19753099449@carlydergard
 DESCRIPTION:Private:\nX-økt\, backe 10x200m. Började med fokus på spän
  stigt löpsteg och bra form. Ökade farten/ansträngningen progressivt. Ef
@@ -1298,7 +1298,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Discogym
 DTSTART;TZID=Europe/Stockholm:20260814T113608
 DTEND;TZID=Europe/Stockholm:20260814T121000
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19737027936@carlydergard
 DESCRIPTION:Private:\nDiscogym. Lite seg efter Way out west igår! \n\nLys
  snade på: \nAnna von Hauswolff - Iconoclasts: Inspirerad av väldigt bra 
@@ -1317,7 +1317,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rolig
 DTSTART;TZID=Europe/Stockholm:20260812T193141
 DTEND;TZID=Europe/Stockholm:20260812T204920
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19715271157@carlydergard
 DESCRIPTION:Notes:\n🌒🤷‍♂️☁️\n\nPrivate:\nPlan: 40-60 min R
  olig. Letade solförmörkelse! Molnigt på Änggårdsbergen\, lite mindre 
@@ -1342,7 +1342,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 30x45/15
 DTSTART;TZID=Europe/Stockholm:20260811T170128
 DTEND;TZID=Europe/Stockholm:20260811T174640
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19697801023@carlydergard
 DESCRIPTION:Private:\n30x45/15. Mål ca 4:30mim/km. Landade på 4:22/km i 
  snitt. Lite väl snabbt kanske! \n\nSetvila efter 20 st pga behövde knyta
@@ -1357,7 +1357,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260809T101806
 DTEND;TZID=Europe/Stockholm:20260809T123428
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19666261399@carlydergard
 DESCRIPTION:Notes:\n😎\n\nPrivate:\nLångpass. Riktigt osugen innan men 
  hittade bra mental plats ändå\, tänkte inte så mycket på hur långt d
@@ -1374,7 +1374,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x8’
 DTSTART;TZID=Europe/Stockholm:20260807T111337
 DTEND;TZID=Europe/Stockholm:20260807T122137
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19638564784@carlydergard
 DESCRIPTION:Notes:\n☑️/🌳/☑️/☑️\n\nPrivate:\n4x8’\, mål 4
  :44 min/km. Dumt att köra komplicerad route (tile hunting) och pass samti
@@ -1398,7 +1398,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gränna
 DTSTART;TZID=Europe/Stockholm:20260806T100026
 DTEND;TZID=Europe/Stockholm:20260806T103328
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19623496977@carlydergard
 DESCRIPTION:Private:\nGränna runt. Lugn runda på väg fr Vadstena till Y
  lva och Thobias bröllop i Jonsered!\n\nStats:\nDistance: 5.60 km\nTime: 3
@@ -1411,7 +1411,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Vätterviksbadet - Vadstena
 DTSTART;TZID=Europe/Stockholm:20260804T163214
 DTEND;TZID=Europe/Stockholm:20260804T165637
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19598675506@carlydergard
 DESCRIPTION:Private:\nVätterviksbadet - Vadstena\, 5km ganska hårt. Tank
  en var typ 9-10 RPE för att få in lite ”high intensity”. \n\nFärsch
@@ -1425,7 +1425,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260803T103015
 DTEND;TZID=Europe/Stockholm:20260803T111055
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19579975651@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp\, NW dr fries 👩‍⚕️🍟. Up
  pstart efter semesteruppehåll! Ganska stark ändå. Men trött och seg?\n
@@ -1441,7 +1441,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260801T101832
 DTEND;TZID=Europe/Stockholm:20260801T115943
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19553200451@carlydergard
 DESCRIPTION:Private:\nLångpass. Alla rundor på koön typ? \n\nGanska ope
  pp\, orkade inte springa t Tjuvkik och tillbaks igen. Blev en del backar o
@@ -1461,7 +1461,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x6’
 DTSTART;TZID=Europe/Stockholm:20260731T153008
 DTEND;TZID=Europe/Stockholm:20260731T160312
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19543017538@carlydergard
 DESCRIPTION:Notes:\n😉😉\n\nPrivate:\nNorsk tröskel 4x6’. Stabilt! 
  Opepp innan men blev ett ganska effektivt pass. \n\nSkumt att första inte
@@ -1478,7 +1478,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Björboholm banvall
 DTSTART;TZID=Europe/Stockholm:20260730T161148
 DTEND;TZID=Europe/Stockholm:20260730T164816
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19530161971@carlydergard
 DESCRIPTION:Notes:\n🚇\n\nPrivate:\nBjörboholm banvall. Omväg till San
  na från badplatsen. Drömsemestern 2026! De flesta märkte knappt att jag
@@ -1492,7 +1492,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 30x45/15
 DTSTART;TZID=Europe/Stockholm:20260728T110215
 DTEND;TZID=Europe/Stockholm:20260728T114154
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19497005253@carlydergard
 DESCRIPTION:Notes:\n@13\,0 km/h\n\n👩‍⚕️🍟\n\nPrivate:\n30x45/15
   @13\,0km/h (4:36/km). Löpband\, NW dr fries högra bandet. Tanken var at
@@ -1512,7 +1512,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 MLR
 DTSTART;TZID=Europe/Stockholm:20260726T141543
 DTEND;TZID=Europe/Stockholm:20260726T154321
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19473216388@carlydergard
 DESCRIPTION:Notes:\n🏄‍♀️\n\nPrivate:\nMLR\, dvs något kortare me
  n mindre såsigt långpass. Medvind första halvan\, gick lätt trots lite
@@ -1532,7 +1532,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260725T152247
 DTEND;TZID=Europe/Stockholm:20260725T155015
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19459489064@carlydergard
 DESCRIPTION:Private:\nRecovery. Men: Fick öka farten pga började regna! 
  Pigga och fräscha ben\, stark.\n\nStats:\nDistance: 5.03 km\nTime: 27:28\
@@ -1545,7 +1545,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260723T102934
 DTEND;TZID=Europe/Stockholm:20260723T115814
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19429287854@carlydergard
 DESCRIPTION:Notes:\n⭕️\n\nPrivate:\nDistans. Berlin-sightseeing: Mauer
  park\, velodrom\, bunkerberg. Kul platser men ganska lång och tråkig vä
@@ -1559,7 +1559,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 30x45/15
 DTSTART;TZID=Europe/Stockholm:20260721T104017
 DTEND;TZID=Europe/Stockholm:20260721T114349
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19400047842@carlydergard
 DESCRIPTION:Private:\n30x45/15. Kände mig seg i början\, eg för tidigt 
  på förmiddagen för att prestera imo. Men bevisligen kunde jag hålla r
@@ -1578,7 +1578,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Weimar
 DTSTART;TZID=Europe/Stockholm:20260719T090332
 DTEND;TZID=Europe/Stockholm:20260719T110326
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19372871470@carlydergard
 DESCRIPTION:Notes:\n12 Jahre später!\n\n🔵🟥⚠️\n\nPrivate:\nWeima
  r\, 12 Jahre später! Sprang förbi (typ) alla gamla ställen. \n\nToapaus
@@ -1596,7 +1596,7 @@ BEGIN:VEVENT
 SUMMARY:🏊 Schwanseebad
 DTSTART;TZID=Europe/Stockholm:20260718T144345
 DTEND;TZID=Europe/Stockholm:20260718T145903
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19363270216@carlydergard
 DESCRIPTION:Notes:\n10x50m \n\n☀️🥰\n\nPrivate:\nSchwanseebad Weimar
  . Fin dag! \n\nBra fart\, fokus på att ”ta med frånskjuter” hela lä
@@ -1611,7 +1611,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Mandarfen - Sankt Leonhard
 DTSTART;TZID=Europe/Stockholm:20260715T111114
 DTEND;TZID=Europe/Stockholm:20260715T121412
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19320846810@carlydergard
 DESCRIPTION:Notes:\n🐐\n\nPrivate:\nMandarfen - Sankt Leonhard. Planen v
  ar att köra nån slags tröskel! Tänkte först 2km uv\, 8 km th\, 2km nv
@@ -1634,7 +1634,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Helkropp
 DTSTART;TZID=Europe/Stockholm:20260713T165638
 DTEND;TZID=Europe/Stockholm:20260713T174058
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19296198530@carlydergard
 DESCRIPTION:Notes:\nWildspitze\n\nPrivate:\nHotellgymmet på Wildspitze. V
  älutrustat gym. Det mesta funkade! Skippade marklyft pga vinylträgolvet 
@@ -1652,7 +1652,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Taschachhaus
 DTSTART;TZID=Europe/Stockholm:20260712T095356
 DTEND;TZID=Europe/Stockholm:20260712T130638
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19280440690@carlydergard
 DESCRIPTION:Notes:\n🐑🐑🐑🐑\n\nPrivate:\nTascachhaus\n\nDel 1: Fu
  ldauer höhenweg\n\nHög risk/reward! Nära att snubbla ngra gånger men g
@@ -1683,7 +1683,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Rifflsee - Mandarfen
 DTSTART;TZID=Europe/Stockholm:20260711T114149
 DTEND;TZID=Europe/Stockholm:20260711T121642
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19266728500@carlydergard
 DESCRIPTION:Notes:\nAlexander Hedin\n\nPrivate:\nRifflsee - Mandarfen med 
  Alex! Oplanerat pass\, ganska lugnt. Go runda!\n\nStats:\nDistance: 4.42 k
@@ -1696,7 +1696,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Wasserfall
 DTSTART;TZID=Europe/Stockholm:20260710T163311
 DTEND;TZID=Europe/Stockholm:20260710T171642
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19257232805@carlydergard
 DESCRIPTION:Notes:\n🏔️\n\nPrivate:\nWasserfall Pitze. Brantare än ja
  g kom ihåg upp! Tanken var att springa till vattenfallet men nöjde mig m
@@ -1713,7 +1713,7 @@ BEGIN:VEVENT
 SUMMARY:🏊 Bodensee OW
 DTSTART;TZID=Europe/Stockholm:20260709T192459
 DTEND;TZID=Europe/Stockholm:20260709T194124
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19246089099@carlydergard
 DESCRIPTION:Notes:\n🏊‍♂️\n\nPrivate:\nBodensee OW. Fin kväll! L
  ånggrunt och lite halt på stenarna. \n\nWurstsalat och Grosses Radler i 
@@ -1726,7 +1726,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Lindau
 DTSTART;TZID=Europe/Stockholm:20260709T104153
 DTEND;TZID=Europe/Stockholm:20260709T111405
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19239808211@carlydergard
 DESCRIPTION:Notes:\n🏝️\n\nPrivate:\nLindau runt. Kul runda\, mkt att 
  se. Ganska varmt\, tog det lugnt. Mycket mer hanterbar värme än igår!\n
@@ -1739,7 +1739,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Wasserburg am Bodensee
 DTSTART;TZID=Europe/Stockholm:20260708T155508
 DTEND;TZID=Europe/Stockholm:20260708T162952
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19229640308@carlydergard
 DESCRIPTION:Notes:\n🥵💭🍺\n\nPrivate:\nWasserburg am Bodensee. Plan
  en var lugn distansrunda\, reka Wasserburg. \n\nVäldigt varmt och jobbigt
@@ -1754,7 +1754,7 @@ BEGIN:VEVENT
 SUMMARY:🏊 Erlenbad\, Alsfeld
 DTSTART;TZID=Europe/Stockholm:20260707T161952
 DTEND;TZID=Europe/Stockholm:20260707T164805
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19215865042@carlydergard
 DESCRIPTION:Notes:\n1000m*\n\n🏊‍♂️☀️🇩🇪\n\nStats:\nDista
  nce: 0.97 km\nTime: 28:13\nAvg pace: 23:28 min/km\nAvg HR: 124 bpm\nElevat
@@ -1766,7 +1766,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Langstedt/Eggebek
 DTSTART;TZID=Europe/Stockholm:20260706T181859
 DTEND;TZID=Europe/Stockholm:20260706T185402
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19203388118@carlydergard
 DESCRIPTION:Notes:\n🇩🇪\n\nPrivate:\nLangstedt/Eggebek. Röra på sig
   efter lång dag i bilen! Mest lugn distansfart men: Ökade lite runt (den
@@ -1780,7 +1780,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260705T202051
 DTEND;TZID=Europe/Stockholm:20260705T210614
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19193615343@carlydergard
 DESCRIPTION:Notes:\n🤢\n\nPrivate:\nDistans. För tätt inpå middag\, l
  ite illamående. Tanken var först långpass\, sen 12 km men landade på 8
@@ -1794,7 +1794,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Backe: 10x200m
 DTSTART;TZID=Europe/Stockholm:20260704T142809
 DTEND;TZID=Europe/Stockholm:20260704T151303
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19176442692@carlydergard
 DESCRIPTION:Notes:\n📈\n\nPrivate:\nBacke: 10x200m\, X-økt. Lite seg i 
  början men kom in i det sen\, kunde progressivt öka farten på dragen. \
@@ -1808,7 +1808,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Discogym
 DTSTART;TZID=Europe/Stockholm:20260703T161648
 DTEND;TZID=Europe/Stockholm:20260703T164425
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19164326644@carlydergard
 DESCRIPTION:Notes:\n🏖️\n\nPrivate:\n=== Strengthlog ===\nExporterat f
  rån Strengthlog:\n\nFredag eftermiddag: axlar\, bröst\, rygg etc.\nBicep
@@ -1823,7 +1823,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 20x45/15
 DTSTART;TZID=Europe/Stockholm:20260630T183243
 DTEND;TZID=Europe/Stockholm:20260630T190117
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19126312418@carlydergard
 DESCRIPTION:Private:\n20x45/15. Støttekvalitetsøkt. Målet var 30 reps s
  ub 4:40 min/km. Kortade till 20 pga orolig mage. Avg pace på intervaller:
@@ -1843,7 +1843,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260629T172236
 DTEND;TZID=Europe/Stockholm:20260629T181811
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19112384391@carlydergard
 DESCRIPTION:Private:\n=== Strengthlog ===\nExporterat från Strengthlog:\n
  \nGolden 5 light\nBicepscurl med EZ-stång 16-10 reps\, 15-15 kg\nBänkpre
@@ -1857,7 +1857,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260628T113004
 DTEND;TZID=Europe/Stockholm:20260628T120718
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19096138929@carlydergard
 DESCRIPTION:Private:\nDistans. Lugnt ned till stan för lite ärenden!\n\n
  Stats:\nDistance: 6.08 km\nTime: 37:14\nAvg pace: 5:56 min/km\nAvg HR: 139
@@ -1869,7 +1869,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260627T093015
 DTEND;TZID=Europe/Stockholm:20260627T111024
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19082986561@carlydergard
 DESCRIPTION:Notes:\n🌴☀️🌩️🥵💦\n\nPrivate:\nLångpass. Lugn
  t i värmen\, lät farten bli vad den blev. Tropisk känsla i luften! Fukt
@@ -1886,7 +1886,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x6'
 DTSTART;TZID=Europe/Stockholm:20260626T114935
 DTEND;TZID=Europe/Stockholm:20260626T123328
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19072088981@carlydergard
 DESCRIPTION:Notes:\n🍳\n\nPrivate:\n4x6'\, mål sub 4:50 min/km. Gick he
  lt okej men sjukt varmt ute! \n\nIntervall 2 var absolut jobbigast. Körde
@@ -1908,7 +1908,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260624T120738
 DTEND;TZID=Europe/Stockholm:20260624T124326
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19047361532@carlydergard
 DESCRIPTION:Private:\n=== Strengthlog ===\nExporterat från Strengthlog:\n
  \nGolden 5 light\nBänkpress 10-8-4 reps\, 20-40-50 kg\nChins 3-3-3 reps\,
@@ -1921,7 +1921,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 30x45/15
 DTSTART;TZID=Europe/Stockholm:20260623T171221
 DTEND;TZID=Europe/Stockholm:20260623T175525
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19037402910@carlydergard
 DESCRIPTION:Notes:\n😎\n\nPrivate:\n30x45/15\, støttekvalitetsøkt. Må
  l sub 4:40 min/km på dragen. Landade på 4:30 i snitt. \n\nVarmt ute! Fö
@@ -1938,7 +1938,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Omberg
 DTSTART;TZID=Europe/Stockholm:20260621T130625
 DTEND;TZID=Europe/Stockholm:20260621T144145
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-19009972093@carlydergard
 DESCRIPTION:Private:\nOmberg. \n\nFörsta 500m extremt brant. Ledtråden f
  anns i namnet: Om-BERG!!! \n\nJättefin utsikt på toppen.\n\nBlev mer lä
@@ -1954,7 +1954,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Till pizzerian
 DTSTART;TZID=Europe/Stockholm:20260620T130606
 DTEND;TZID=Europe/Stockholm:20260620T131956
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18995556311@carlydergard
 DESCRIPTION:Notes:\n🍕\n\nStats:\nDistance: 2.35 km\nTime: 13:50\nAvg pa
  ce: 5:53 min/km\nAvg HR: 136 bpm\nElevation gain: 19 m\nSuffer score: 3
@@ -1965,7 +1965,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Chins&dips
 DTSTART;TZID=Europe/Stockholm:20260620T125848
 DTEND;TZID=Europe/Stockholm:20260620T130116
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18995323845@carlydergard
 DESCRIPTION:Private:\nChips&dipp\n\n=== Strengthlog ===\nExporterat från 
  Strengthlog:\n\nChins&dip\nChins 5-1 reps\, 75-75 kg\nDips 5 reps\, 75 kg\
@@ -1977,7 +1977,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Omväg till bad
 DTSTART;TZID=Europe/Stockholm:20260620T104750
 DTEND;TZID=Europe/Stockholm:20260620T112047
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18993979033@carlydergard
 DESCRIPTION:Private:\nRecovery\, omväg till ytterby.\n\nStats:\nDistance:
   5.05 km\nTime: 32:57\nAvg pace: 6:32 min/km\nAvg HR: 134 bpm\nElevation g
@@ -1989,7 +1989,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 5x5’
 DTSTART;TZID=Europe/Stockholm:20260619T101507
 DTEND;TZID=Europe/Stockholm:20260619T105843
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18981592578@carlydergard
 DESCRIPTION:Notes:\n🌸🪻🌼🌹🌺🌻🌷\n\nGlad midsommar!\n\nPri
  vate:\nNorsk tröskel: 5x5’. Hovedkvalitetsøkt. Mål ca 4:45min/km\, me
@@ -2009,7 +2009,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 30x45/15
 DTSTART;TZID=Europe/Stockholm:20260617T180350
 DTEND;TZID=Europe/Stockholm:20260617T184757
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18960305209@carlydergard
 DESCRIPTION:Notes:\n🇳🇴\n\nPrivate:\n30x45/15\, støttekvalitetsøkt.
   Mål sub 4:40min/km\, men svårt att pace:a på så korta drag\, blev på
@@ -2029,7 +2029,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Safjället med Attila
 DTSTART;TZID=Europe/Stockholm:20260614T162701
 DTEND;TZID=Europe/Stockholm:20260614T172121
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18918976894@carlydergard
 DESCRIPTION:Notes:\nAttila Fülöp\n\nStats:\nDistance: 8.89 km\nTime: 54:
  20\nAvg pace: 6:04 min/km\nAvg HR: 153 bpm\nElevation gain: 166 m\nSuffer 
@@ -2041,7 +2041,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260613T130510
 DTEND;TZID=Europe/Stockholm:20260613T144949
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18903196104@carlydergard
 DESCRIPTION:Private:\nLångpass. Duggregn. Lugn runda! Kul att fortf hitta
   nya ställen i stan\, idag berget vid Sannegårdshamnen. \n\nMålet var a
@@ -2060,7 +2060,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x5’
 DTSTART;TZID=Europe/Stockholm:20260611T193250
 DTEND;TZID=Europe/Stockholm:20260611T201205
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18881506040@carlydergard
 DESCRIPTION:Private:\nNorsk tröskel 4x5’. Sent pass pga mycket på jobb
  et. Vaknade tidigt för tidigt möte\, sedan sent jobb. Eg lite trött?\n\
@@ -2078,7 +2078,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260610T121542
 DTEND;TZID=Europe/Stockholm:20260610T125606
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18862904084@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp. Bra pass! Reps-pb på knöböj: 9 
  reps på 50kg\, ganska strikt med bra djup.\n\n=== Strengthlog ===\nExport
@@ -2094,7 +2094,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 25x45/15
 DTSTART;TZID=Europe/Stockholm:20260609T170941
 DTEND;TZID=Europe/Stockholm:20260609T174750
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18852197452@carlydergard
 DESCRIPTION:Notes:\n🇳🇴\n\nPrivate:\n25x45/15. Målet var att ta det 
  lugnare än förra veckan! Blev lugnare men också snabbare? Bättre form 
@@ -2112,7 +2112,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Älgrundan med Attila
 DTSTART;TZID=Europe/Stockholm:20260607T172859
 DTEND;TZID=Europe/Stockholm:20260607T181503
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18826785113@carlydergard
 DESCRIPTION:Notes:\nAttila Fülöp\n\nPrivate:\nÄlgrundan med Attila. Tre
  vlig runda! \n\nHade eg inte tänkt springa idag men: Bra initiativ av Att
@@ -2129,7 +2129,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 MLR
 DTSTART;TZID=Europe/Stockholm:20260606T112639
 DTEND;TZID=Europe/Stockholm:20260606T125313
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18808003461@carlydergard
 DESCRIPTION:Notes:\n☀️😎\n\nPrivate:\nLångpass. Egentligen ca 16 km
   men glömde starta klockan… Eg två identiskt spegelvända halvor. Stö
@@ -2146,7 +2146,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260605T114747
 DTEND;TZID=Europe/Stockholm:20260605T121911
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18794730135@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp aka G5 light. Egentligen helt emot 
  min ideologi att träna nåt annat än bröst&biceps på en fredag men det
@@ -2161,7 +2161,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 2x10’
 DTSTART;TZID=Europe/Stockholm:20260604T180856
 DTEND;TZID=Europe/Stockholm:20260604T185129
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18786290774@carlydergard
 DESCRIPTION:Notes:\n+4x100m strides\n\nPrivate:\nHovedkvalitetsøkt: 2x10
  ’ + 4x100m strides. Mål sub 5:00 på intervallerna (tröskelfart+10s). 
@@ -2178,7 +2178,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 20x45/15
 DTSTART;TZID=Europe/Stockholm:20260602T175829
 DTEND;TZID=Europe/Stockholm:20260602T183120
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18757951312@carlydergard
 DESCRIPTION:Notes:\n🪻\n\nPrivate:\n20x45/15. Mål ca 4:39 min/km\, dvs 
  tröskelfart minus ca 7s. Landade på 4:37 min/km i snitt\, men blev kansk
@@ -2199,7 +2199,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Komorebi i Änggårdsbergen
 DTSTART;TZID=Europe/Stockholm:20260531T120847
 DTEND;TZID=Europe/Stockholm:20260531T133853
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18728010575@carlydergard
 DESCRIPTION:Notes:\n+Näsduksträdet\n\n☀️🌿🤧\n\nPrivate:\nKomore
  bi i Änggårdsbergen. Trevlig runda! Pulsen fortf lite hög jämfört med
@@ -2222,7 +2222,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Inte Stockholm Marathon
 DTSTART;TZID=Europe/Stockholm:20260530T123715
 DTEND;TZID=Europe/Stockholm:20260530T130720
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18713751561@carlydergard
 DESCRIPTION:Notes:\nMen väl en lugn* jogg i ett somrigt gbg\n\n*enl själ
  vbild\, inte puls\n\nPrivate:\nInte Stockholm Marathon. Men väl en lugn* 
@@ -2239,7 +2239,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260529T113734
 DTEND;TZID=Europe/Stockholm:20260529T121454
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18700238745@carlydergard
 DESCRIPTION:Notes:\n💥\n\nPrivate:\nBaslyft helkropp. Känns fel att tr
  äna ben på en fredag! Fick gå för den här gången. \n\nOväntat stark
@@ -2255,7 +2255,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260528T171722
 DTEND;TZID=Europe/Stockholm:20260528T175058
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18690700239@carlydergard
 DESCRIPTION:Notes:\n🪻\n\nPrivate:\nDistans? Oklar plan. Nystart! Otroli
  gt fint ute. Syrénen blommar. \n\n🪻🪻🪻🪻🪻\n\nKänslan i krop
@@ -2277,7 +2277,7 @@ BEGIN:VEVENT
 SUMMARY:🧘 Yoga
 DTSTART;TZID=Europe/Stockholm:20260526T173047
 DTEND;TZID=Europe/Stockholm:20260526T180047
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18663894103@carlydergard
 DESCRIPTION:Notes:\nVåning 32\n\n🧘‍♂️\n\nPrivate:\nYoga\, cityga
  te våning 32 med Skanska. Är inte så stel som jag tror! Men ofta ljumsk
@@ -2289,7 +2289,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260525T115707
 DTEND;TZID=Europe/Stockholm:20260525T122952
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18645636951@carlydergard
 DESCRIPTION:Private:\nÖverkropp. Omstart efter katastrofal träningsperio
  d! Järnbrist och förkylning... Fort lite snorig men påverkade nog inte.
@@ -2307,7 +2307,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Trail
 DTSTART;TZID=Europe/Stockholm:20260514T144540
 DTEND;TZID=Europe/Stockholm:20260514T152508
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18504204040@carlydergard
 DESCRIPTION:Notes:\n🦌\n\nPrivate:\nTrail\, distans. Säsongsinvigning a
  v ”Grill-Eric Trail”! \n\n3 dagar med järntabletter. Viss placeboeffe
@@ -2327,7 +2327,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 ?
 DTSTART;TZID=Europe/Stockholm:20260510T155823
 DTEND;TZID=Europe/Stockholm:20260510T162815
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18453458869@carlydergard
 DESCRIPTION:Notes:\n😵‍💫🩸⚙️\n\nPrivate:\nTänkte springa 8 k
  m runt Safjället med lite strides på slutet. Blev tyvärr fett trött oc
@@ -2356,7 +2356,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260508T114540
 DTEND;TZID=Europe/Stockholm:20260508T122026
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18423192277@carlydergard
 DESCRIPTION:Notes:\nDiscofredag!\n\nPrivate:\nÖverkropp / Discofredag! \n
  \nÖm i armveck och sinne efter blodprov som visat 4\,5 i ferritin-nivåer
@@ -2373,7 +2373,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x3km @MP
 DTSTART;TZID=Europe/Stockholm:20260504T173145
 DTEND;TZID=Europe/Stockholm:20260504T184146
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18374302155@carlydergard
 DESCRIPTION:Notes:\n😐\n\nPrivate:\n3x3km @MP. Kändes bättre än 2x3km
   förra veckan men fortfarande för tufft för marafart!\n\nFörsta interv
@@ -2391,7 +2391,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260502T105840
 DTEND;TZID=Europe/Stockholm:20260502T132515
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18344707350@carlydergard
 DESCRIPTION:Notes:\nZ2\n\n🪡🧵🏝️\n\nPrivate:\nLångpass\, z2. Tan
  en var 22 km men rundan rubt Skräddarön var visst 24\, mindes fel. Fick 
@@ -2409,7 +2409,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Orientering med Märta
 DTSTART;TZID=Europe/Stockholm:20260501T132416
 DTEND;TZID=Europe/Stockholm:20260501T141011
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18331799076@carlydergard
 DESCRIPTION:Notes:\n5 kontroller hittaut\n\n🧭\n\nPrivate:\nOrientering 
  med Märta\, 5 kontroller hittaut. 4 strides på slutet!\n\nStats:\nDistan
@@ -2422,7 +2422,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic
 DTSTART;TZID=Europe/Stockholm:20260430T103821
 DTEND;TZID=Europe/Stockholm:20260430T113711
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18316618686@carlydergard
 DESCRIPTION:Notes:\n+ 6x100m strides\n\n🐳🏰\n\nPrivate:\nGen-aerobic 
  + strides 10 km. Kändes som ett vanligt segt/tråkigt distanspass. \n\n1:
@@ -2437,7 +2437,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260429T114056
 DTEND;TZID=Europe/Stockholm:20260429T121112
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18303779236@carlydergard
 DESCRIPTION:Notes:\n“The greatest feeling you can get in a gym\, or the 
  most satisfying feeling you can get in the gym\, is the pump. [...]” - A
@@ -2468,7 +2468,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 2x3km @MP
 DTSTART;TZID=Europe/Stockholm:20260428T172317
 DTEND;TZID=Europe/Stockholm:20260428T181438
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18294033306@carlydergard
 DESCRIPTION:Notes:\n☹️\n\nPrivate:\n2x3km @MP. 5:00min/km känns fortf
  arande för hårt för MP men gick att genomför iaf! Ungefär lika jobbig
@@ -2485,7 +2485,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260426T141629
 DTEND;TZID=Europe/Stockholm:20260426T143638
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18265533479@carlydergard
 DESCRIPTION:Notes:\n+ ”Smart strides”\n\nPrivate:\nRecovery. Målet va
  r 5km men kortade ned pga orolig mage! Näsan rann rätt mycket också\, p
@@ -2508,7 +2508,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260425T122755
 DTEND;TZID=Europe/Stockholm:20260425T141939
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18251430665@carlydergard
 DESCRIPTION:Private:\nLångpass. Målet var 18-22 km lugnt. \n\nGanska seg
   första 5 km. Släppte vid Älvsborgsbron\, inspg att jag hade rätt låg
@@ -2530,7 +2530,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260424T113342
 DTEND;TZID=Europe/Stockholm:20260424T120841
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18236698321@carlydergard
 DESCRIPTION:Notes:\n💪\n\nPrivate:\nÖverkropp. Riktigt bra pump! Eller 
  är det bara belysningen på Omnias omklädningsrum som är väldigt smick
@@ -2548,7 +2548,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x2km @MP
 DTSTART;TZID=Europe/Stockholm:20260423T165636
 DTEND;TZID=Europe/Stockholm:20260423T175114
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18227332288@carlydergard
 DESCRIPTION:Private:\n3x2km @MP. \n\nVarmt vårväder\, fick ta av jackan 
  o gömma i en buske sista intervallen. Ovant!\n\nBlandade känslor: 4 veck
@@ -2571,7 +2571,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic + speed
 DTSTART;TZID=Europe/Stockholm:20260421T173804
 DTEND;TZID=Europe/Stockholm:20260421T182451
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18199929325@carlydergard
 DESCRIPTION:Notes:\n6x100m strides\n\n🫩\n\nPrivate:\nGen-aerobic+Speed\
  , 6x100m strides. \n\nOk feeling i benen äntligen! Känns som tåhävning
@@ -2592,7 +2592,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260420T175221
 DTEND;TZID=Europe/Stockholm:20260420T183115
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18186101301@carlydergard
 DESCRIPTION:Private:\nRecovery. Planen var 6-8km superlugnt. \n\nRätt ok 
  ben? Har varit stel utsida vänster vad/fotled under dagen men det påverk
@@ -2610,7 +2610,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic
 DTSTART;TZID=Europe/Stockholm:20260418T114924
 DTEND;TZID=Europe/Stockholm:20260418T124842
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18156128631@carlydergard
 DESCRIPTION:Notes:\n🥠\n\nPrivate:\nGen-aerobic. Rätt beslut att skippa
   Kungsbackaloppet idag\, men bättre känsla i kroppen! Inte den totala tr
@@ -2626,7 +2626,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Överkropp
 DTSTART;TZID=Europe/Stockholm:20260416T114520
 DTEND;TZID=Europe/Stockholm:20260416T121606
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18131585687@carlydergard
 DESCRIPTION:Notes:\n💪🪩\n\nPrivate:\nÖverkropp. Press och bänk med 
  hantlar\, funkade bra. Mycket pump!💪💪💪\n\nKände inte alls av tr
@@ -2642,7 +2642,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic?
 DTSTART;TZID=Europe/Stockholm:20260415T164431
 DTEND;TZID=Europe/Stockholm:20260415T172530
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18119717643@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nGen-aerobic? Oklart pass för att k
  änna på kroppen efter slitna veckor och en helg med diffusa infektionssy
@@ -2660,7 +2660,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Discofredag
 DTSTART;TZID=Europe/Stockholm:20260410T162620
 DTEND;TZID=Europe/Stockholm:20260410T170656
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18054724024@carlydergard
 DESCRIPTION:Notes:\n💪\n\nPrivate:\n=== Strengthlog ===\nExporterat frå
  n Strengthlog:\n\nDiscofredag\nBicepscurl med EZ-stång 7-5 reps\, 20-20 k
@@ -2674,7 +2674,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 MLR
 DTSTART;TZID=Europe/Stockholm:20260409T162451
 DTEND;TZID=Europe/Stockholm:20260409T175602
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18042545059@carlydergard
 DESCRIPTION:Private:\nPlan ”Med-long run 19 km”\, kortade till 16 pga 
  sliten. Kändes iofs rätt bra första 5km\, klarade att hålla 5:1x-fart 
@@ -2700,7 +2700,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260408T072242
 DTEND;TZID=Europe/Stockholm:20260408T075556
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18022560919@carlydergard
 DESCRIPTION:Notes:\n💤\n\nStats:\nDistance: 5.57 km\nTime: 33:14\nAvg pa
  ce: 5:51 min/km\nAvg HR: 148 bpm\nElevation gain: 11 m\nSuffer score: 9
@@ -2711,7 +2711,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 5km @LT
 DTSTART;TZID=Europe/Stockholm:20260407T170146
 DTEND;TZID=Europe/Stockholm:20260407T175522
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-18014830123@carlydergard
 DESCRIPTION:Notes:\n”😐 Normal”…\n\nPrivate:\nDet stod ”LT 18 km
   with 11 km at LT pace” men hade i samspel med CoachGPT bestämt att kor
@@ -2737,7 +2737,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260406T134229
 DTEND;TZID=Europe/Stockholm:20260406T144449
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17999336888@carlydergard
 DESCRIPTION:Notes:\n🌪️\n\nPrivate:\nPlan ”Recovery + speed 11 km wi
  th 6 x 100 m strides”. Blev något kortare och bara en stride. Fortf lit
@@ -2771,7 +2771,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 5x800m\, avbröt
 DTSTART;TZID=Europe/Stockholm:20260403T102634
 DTEND;TZID=Europe/Stockholm:20260403T110559
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17959056817@carlydergard
 DESCRIPTION:Private:\n”VO2max 13 km with 5 x 800 m at 5K race pace\; jog
   50-90% interval time”. Hade bestämt innan att bara köra 5x800m @5kP o
@@ -2796,7 +2796,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260401T113457
 DTEND;TZID=Europe/Stockholm:20260401T121233
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17935626755@carlydergard
 DESCRIPTION:Notes:\n💪💭🍻🍕\n\nPrivate:\nBaslyft helkropp. Omnia.
   \n\nDjupa men lätta squats\, känns som jag tappat djupet lite igen. Myc
@@ -2813,7 +2813,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 13 km
 DTSTART;TZID=Europe/Stockholm:20260331T175158
 DTEND;TZID=Europe/Stockholm:20260331T190826
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17927556707@carlydergard
 DESCRIPTION:Notes:\n🚘\n\nPrivate:\nGen-aerobic 13 km. Kände mig ganska
   pigg och fräsch första km\, bättre än på flera veckor\, men sen slog
@@ -2829,7 +2829,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 10km @MP
 DTSTART;TZID=Europe/Stockholm:20260329T121015
 DTEND;TZID=Europe/Stockholm:20260329T141407
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17900325867@carlydergard
 DESCRIPTION:Notes:\n💀\n\nPrivate:\nLong run 22km 10km @MP. Eg ”Marath
  on-pace run 26 km with 19 km at marathon pace” enl Pfitzinger men hade r
@@ -2848,7 +2848,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Chins
 DTSTART;TZID=Europe/Stockholm:20260328T121300
 DTEND;TZID=Europe/Stockholm:20260328T123200
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17896638663@carlydergard
 DESCRIPTION:Private:\n=== Strengthlog ===\nExporterat från Strengthlog:\n
  \nLördag lunch: Chins\nChins 5-4-4 reps\, 75-75-75 kg\nTotalvolym: 975 kg
@@ -2859,7 +2859,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260328T120445
 DTEND;TZID=Europe/Stockholm:20260328T124607
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17887168491@carlydergard
 DESCRIPTION:Notes:\n🫪\n\nPrivate:\nRecovery. Helvila igår och lugnt te
  mpo. Ändå stel och sliten i vaderna? \n\n3 pauser för chins. 5-4-4 reps
@@ -2877,7 +2877,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run
 DTSTART;TZID=Europe/Stockholm:20260326T173548
 DTEND;TZID=Europe/Stockholm:20260326T193413
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17868503646@carlydergard
 DESCRIPTION:Notes:\n🙂‍↔️\n\nPrivate:\nMed-long run 23 km. Mål: 5
  :1x min/km. Klarade varken målpace eller måldistans! VÄLDIGT sliten i k
@@ -2900,7 +2900,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery + speed 10 km
 DTSTART;TZID=Europe/Stockholm:20260325T165123
 DTEND;TZID=Europe/Stockholm:20260325T175115
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17855297109@carlydergard
 DESCRIPTION:Notes:\n6 x 100 m strides\n\n🥋\n\nPrivate:\nRecovery + spee
  d 10 km with 6 x 100 m strides. Riktigt seg! Trött i kroppen efter mkt l
@@ -2918,7 +2918,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260323T175602
 DTEND;TZID=Europe/Stockholm:20260323T183341
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17830190444@carlydergard
 DESCRIPTION:Private:\nRecovery. Skulle varit 10 km men beslutade att korta
   ned pga tight inpå 32km igår och svårplanerad vecka pga konferens mm
@@ -2932,7 +2932,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Long run 32 km
 DTSTART;TZID=Europe/Stockholm:20260322T115116
 DTEND;TZID=Europe/Stockholm:20260322T144706
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17816457290@carlydergard
 DESCRIPTION:Notes:\n🚂\n\nPrivate:\nLong run 32 km\, mål 5:2x min/km. M
  otvind första halvan\, medvind andra. Siktade på långsmma delen av span
@@ -2955,7 +2955,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery + speed 11 km
 DTSTART;TZID=Europe/Stockholm:20260321T120536
 DTEND;TZID=Europe/Stockholm:20260321T131322
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17801994859@carlydergard
 DESCRIPTION:Notes:\n6 x 100 m strides\n\nPrivate:\nRecovery + speed 11 km 
  with 6 x 100 m strides. Fortf gnska nedtränad kropp? Piggnade till lite u
@@ -2970,7 +2970,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260320T113643
 DTEND;TZID=Europe/Stockholm:20260320T121716
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17789733335@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp. Skippade tyngsta set:et knäböj p
  ga hög löpvolym nu!\n\n=== Strengthlog ===\nExporterat från Strengthlog
@@ -2984,7 +2984,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 10km @MP
 DTSTART;TZID=Europe/Stockholm:20260319T172343
 DTEND;TZID=Europe/Stockholm:20260319T185250
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17781999087@carlydergard
 DESCRIPTION:Notes:\n🧠🫯\n\nPrivate:\n10km @LT\, mål 4:45min/km. MEN:
   Väldigt sliten de senaste passen\, tanken var att känna på kroppen und
@@ -3010,7 +3010,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260318T165702
 DTEND;TZID=Europe/Stockholm:20260318T174935
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17768781052@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nRecovery 8km. Aikidopasset. \n\nFort
  f riktigt seg kropp! Stressad och hungrig (trots lunch på ullevi med till
@@ -3027,7 +3027,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run 19 km
 DTSTART;TZID=Europe/Stockholm:20260317T165226
 DTEND;TZID=Europe/Stockholm:20260317T183932
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17756834502@carlydergard
 DESCRIPTION:Private:\nMed-long run 19 km. Målfart ca 5:15-5:20min/km\, dv
  s ”vanliga mlr-farten.\n\nVäldigt stel från knän och nedåt! Volymen 
@@ -3056,7 +3056,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Long run 29 km
 DTSTART;TZID=Europe/Stockholm:20260315T110645
 DTEND;TZID=Europe/Stockholm:20260315T134335
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17730880165@carlydergard
 DESCRIPTION:Private:\nLong run 29 km\, målfart ca 5:15-5:25 min/km. Känd
  es liksom både lite pressat och helt rimligt på samma gång? Det gick ju
@@ -3079,7 +3079,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260314T130218
 DTEND;TZID=Europe/Stockholm:20260314T134108
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17718717315@carlydergard
 DESCRIPTION:Notes:\n⭕️\n\nPrivate:\nRecovery. Mål: Att ta det superlu
  gnt! Dvs typ 6:20-tempo. Blev något snabbare men tog iofs 2 pauser för c
@@ -3094,7 +3094,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run 18 km
 DTSTART;TZID=Europe/Stockholm:20260313T165608
 DTEND;TZID=Europe/Stockholm:20260313T183517
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17710337791@carlydergard
 DESCRIPTION:Notes:\n🛳️\n\nPrivate:\nMed-long run 18 km. Ganska seg! G
  ick något bättre andra halvan när jag hade medvind. Men ändå riktigt 
@@ -3111,7 +3111,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260312T114020
 DTEND;TZID=Europe/Stockholm:20260312T121932
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17695497537@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp. Omnia. Stabilt. Chins går framåt
  ! Övriga lyft marginal gains.\n\n=== Strengthlog ===\nExporterat från St
@@ -3126,7 +3126,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic + speed 11 km
 DTSTART;TZID=Europe/Stockholm:20260311T165551
 DTEND;TZID=Europe/Stockholm:20260311T175930
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17687096450@carlydergard
 DESCRIPTION:Notes:\n8 x 100 m strides\n\n🥋\n\nPrivate:\nGen-aerobic + s
  peed 11 km with 8 x 100 m strides. Lite stressat pass att få in under aik
@@ -3141,7 +3141,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 8km @LT
 DTSTART;TZID=Europe/Stockholm:20260309T173029
 DTEND;TZID=Europe/Stockholm:20260309T185927
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17662627237@carlydergard
 DESCRIPTION:Notes:\n😮‍💨\n\nPrivate:\n8km @LT\, målfart 4:42-4:45.
   Landade på 4:46 min/km på LT-delen. Nära skjuter ingen hare!? \n\nTog 
@@ -3164,7 +3164,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260308T104842
 DTEND;TZID=Europe/Stockholm:20260308T114134
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17645761707@carlydergard
 DESCRIPTION:Notes:\nPfitzinger 18/55: Training block 1 - Endurance ✅\n\n
  Private:\nRecovery 8km. Försökte hålla drt superlugnt! Obligatorisk pau
@@ -3179,7 +3179,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run 19 km
 DTSTART;TZID=Europe/Stockholm:20260307T112145
 DTEND;TZID=Europe/Stockholm:20260307T130730
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17634988007@carlydergard
 DESCRIPTION:Notes:\n🌧️🎧🙂\n\nPrivate:\nMed-long run 19 km. Hämt
  a sovsäck i Askim inför MYs övernattning på dojon!\n\nMålfart ca 5:10
@@ -3201,7 +3201,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260306T115656
 DTEND;TZID=Europe/Stockholm:20260306T131951
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17623728917@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp\, G5 light. Omnia. Bra pass! Glömd
  e stoppa klockan efter…\n\n=== Strengthlog ===\nExporterat från Strengt
@@ -3216,7 +3216,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260305T072609
 DTEND;TZID=Europe/Stockholm:20260305T080112
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17609736078@carlydergard
 DESCRIPTION:Notes:\n💤\n\nPrivate:\nRecovery. Riktigt seg och morgontrö
  tt! Ändå habil hastighet? Mest pga nedförsbacke och mkt trafikljus kans
@@ -3232,7 +3232,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 13 km
 DTSTART;TZID=Europe/Stockholm:20260304T173440
 DTEND;TZID=Europe/Stockholm:20260304T185030
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17603679724@carlydergard
 DESCRIPTION:Private:\nGen-aerobic 13 km. Målfart: 5:20-5:40 min/km. \n\nF
  örsta gången under Pfitzinger-programmet jag behövt lägga SOS-pass tv
@@ -3249,7 +3249,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic + speed 13 km
 DTSTART;TZID=Europe/Stockholm:20260303T171258
 DTEND;TZID=Europe/Stockholm:20260303T183426
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17590669761@carlydergard
 DESCRIPTION:Notes:\n10 x 100 m strides\n\nArkitekturkritik: Se bild\n\nPri
  vate:\nGen-aerobic + speed 13 km with 10 x 100 m strides. Fin kväll! Lite
@@ -3265,7 +3265,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 16km @MP
 DTSTART;TZID=Europe/Stockholm:20260301T110056
 DTEND;TZID=Europe/Stockholm:20260301T131902
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17563995204@carlydergard
 DESCRIPTION:Notes:\n🚜💨\n\nPrivate:\nMarathon-pace run 26 km with 16 
  km at marathon pace. Målfart 5:00min/km på MP. Lätt första halva (medv
@@ -3296,7 +3296,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 16 km
 DTSTART;TZID=Europe/Stockholm:20260227T164802
 DTEND;TZID=Europe/Stockholm:20260227T182453
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17543634842@carlydergard
 DESCRIPTION:Private:\nGen-aerobic 16 km. Måltempo: 5:20-5:40 min/km.\n\nA
  vg pace landade på 5:44min/km så missade måltempot men tror det berodde
@@ -3313,7 +3313,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260226T120452
 DTEND;TZID=Europe/Stockholm:20260226T124603
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17528923951@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp\, G5 light Omnia. Monkey stronk.\n\
  n=== Strengthlog ===\nExporterat från Strengthlog:\n\nGolden 5 light\nBä
@@ -3327,7 +3327,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260225T173111
 DTEND;TZID=Europe/Stockholm:20260225T181923
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17520549705@carlydergard
 DESCRIPTION:Private:\nRecovery. Lugnt! Tänkte springa i Änggårdsbergen 
  men det var för isigt. Hemskt väder: Regnigt\, blåsigt\, fuktigt och ka
@@ -3342,7 +3342,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 8km @LT
 DTSTART;TZID=Europe/Stockholm:20260224T165603
 DTEND;TZID=Europe/Stockholm:20260224T181126
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17507878565@carlydergard
 DESCRIPTION:Notes:\n⛸️🤬\n\nPrivate:\nLT 14 km with 8 km at LT pace.
   Pigg och stark kropp\, bra känsla. Men: Fett halt ute! Trots plusgrader 
@@ -3367,7 +3367,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260222T173944
 DTEND;TZID=Europe/Stockholm:20260222T182921
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17486641275@carlydergard
 DESCRIPTION:Notes:\n🌨️\n\nPrivate:\nRecovery. Mycket lugnt! Lite slas
  kslirigt i början och började snöa rätt mycket halvvägs. Saknas ngra 
@@ -3385,7 +3385,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run 24 km
 DTSTART;TZID=Europe/Stockholm:20260221T130036
 DTEND;TZID=Europe/Stockholm:20260221T151353
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17472604834@carlydergard
 DESCRIPTION:Notes:\nEn blandning av blött och kallt!\n\n🌧️🌨️\n\
  nPrivate:\nMed-long run 24 km. Målfart ca 5:10-5:25. Siktade på 5:20 min
@@ -3407,7 +3407,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260220T114124
 DTEND;TZID=Europe/Stockholm:20260220T121743
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17459759019@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp\, aka g5 light. Omnia. Nice!\n\nBä
  ttre känsla i tandköttet idag. Borstade noga och spolade med vatten igå
@@ -3423,7 +3423,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 16 km
 DTSTART;TZID=Europe/Stockholm:20260219T150053
 DTEND;TZID=Europe/Stockholm:20260219T163457
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17451290523@carlydergard
 DESCRIPTION:Private:\nGen-aerobic 16 km. Ganska seg efter heldagsutbildnin
  g på teams\, ”Introduktion till Skanska Sverige”. Dessutom lite dåli
@@ -3441,7 +3441,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260218T071746
 DTEND;TZID=Europe/Stockholm:20260218T074933
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17435870290@carlydergard
 DESCRIPTION:Notes:\n🫩💭🛏️\n\nStats:\nDistance: 5.57 km\nTime: 31
  :47\nAvg pace: 5:41 min/km\nAvg HR: 143 bpm\nElevation gain: 10 m\nSuffer 
@@ -3453,7 +3453,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic + speed 13 km
 DTSTART;TZID=Europe/Stockholm:20260217T171045
 DTEND;TZID=Europe/Stockholm:20260217T183350
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17429999289@carlydergard
 DESCRIPTION:Notes:\n8 x 100 m strides +  6 x 10 s hill sprints\n\n🔥🐎
  \n\nPrivate:\nGen-aerobic + speed 13 km with 6 x 10 sec hill sprints + 8 x
@@ -3478,7 +3478,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260216T172315
 DTEND;TZID=Europe/Stockholm:20260216T181052
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17417868754@carlydergard
 DESCRIPTION:Notes:\n🥶\n\nPrivate:\nRecovery. Kort paus för chins (3 re
  ps) på Hvitfeldtskas utegym. Inte den SUPERLÄTTA känslan från de senas
@@ -3496,7 +3496,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run 23 km
 DTSTART;TZID=Europe/Stockholm:20260214T121300
 DTEND;TZID=Europe/Stockholm:20260214T141402
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17394479691@carlydergard
 DESCRIPTION:Notes:\n☀️❄️\n\nPrivate:\nMed-long run 23 km\, målfar
  t ca 5:10–5:25. Lite seg start men höll ändå tänkt tempo ganska lät
@@ -3517,7 +3517,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260213T070945
 DTEND;TZID=Europe/Stockholm:20260213T074610
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17381127398@carlydergard
 DESCRIPTION:Notes:\n😴\n\nPrivate:\nRecovery. Kallt! Tänkte innan: Jag 
  hatar att springa på morgonen\, detta kommer bli hemskt? Men... det var o
@@ -3535,7 +3535,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 6km @LT
 DTSTART;TZID=Europe/Stockholm:20260212T173018
 DTEND;TZID=Europe/Stockholm:20260212T184340
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17375751351@carlydergard
 DESCRIPTION:Notes:\n🙏\n\nPrivate:\nLT 13 km with 6 km at LT pace. Måle
  t var 4:40-4:45 som LT. Kändes hanterbart! Landade ju på 4:45 i snitt ti
@@ -3562,7 +3562,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260211T113948
 DTEND;TZID=Europe/Stockholm:20260211T121522
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17361072762@carlydergard
 DESCRIPTION:Private:\nBaslyft helkropp\, aka "golden 5 light". Omnia. Bra 
  pass!\n\n=== Strengthlog ===\nExporterat från Strengthlog:\n\nGolden 5 li
@@ -3576,7 +3576,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 16 km
 DTSTART;TZID=Europe/Stockholm:20260210T171144
 DTEND;TZID=Europe/Stockholm:20260210T184601
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17353178993@carlydergard
 DESCRIPTION:Private:\nGen-aerobic 16 km. På spaning efter barmark. Gick g
  anska bra\, blev en relativt platt och snöfri runda. \n\nKände mig stark
@@ -3595,7 +3595,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260209T180538
 DTEND;TZID=Europe/Stockholm:20260209T184316
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17341455390@carlydergard
 DESCRIPTION:Private:\nRecovery. Mkt lugnt! Ganska snöigt och slitigt ute.
   Trailskor funkade\, fast halt ibland. \n\nFortsätter lyssna på gamla fa
@@ -3613,7 +3613,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 13km @MP
 DTSTART;TZID=Europe/Stockholm:20260208T102556
 DTEND;TZID=Europe/Stockholm:20260208T121802
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17327027221@carlydergard
 DESCRIPTION:Notes:\n🙃\n\nPrivate:\nMarathon-pace run 21 km with 13 km a
  t marathon pace. Konservativ MP: 5:00min/km. Pfitzinger vill ju att man sk
@@ -3640,7 +3640,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 16 km
 DTSTART;TZID=Europe/Stockholm:20260206T115736
 DTEND;TZID=Europe/Stockholm:20260206T133202
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17305475012@carlydergard
 DESCRIPTION:Notes:\n🌨️🌨️🌨️\n\nPrivate:\nGen-aerobic 16 km. 
  Snöigt ute\, tanken vara att hålla anträngningen på rätt nivå och l
@@ -3661,7 +3661,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft helkropp
 DTSTART;TZID=Europe/Stockholm:20260205T114232
 DTEND;TZID=Europe/Stockholm:20260205T121401
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17293930866@carlydergard
 DESCRIPTION:Private:\nG5 light\, Omnia. Bra pass\, bra utrustning. Blev tr
  ött. Funkade skitbra!\n\nLyssnade på en gammal favorit: Dream theater - 
@@ -3678,7 +3678,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260204T175602
 DTEND;TZID=Europe/Stockholm:20260204T185002
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17286325106@carlydergard
 DESCRIPTION:Private:\nRecovery. Paus för 2 sets chins på Hvitfeldtskas u
  tegym: 3-1. Fortf askallt.\n\nStats:\nDistance: 7.99 km\nTime: 54:00\nAvg 
@@ -3691,7 +3691,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic + speed 13 km
 DTSTART;TZID=Europe/Stockholm:20260203T174148
 DTEND;TZID=Europe/Stockholm:20260203T190233
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17274465775@carlydergard
 DESCRIPTION:Notes:\n8 x 100 m strides & 6 x 10 s hill sprints\n\nPrivate:\
  nGen-aerobic + speed 13 km with 6 x 10 s hill sprints + 8 x 100 m strides.
@@ -3711,7 +3711,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Egnahemsvägen helkropp
 DTSTART;TZID=Europe/Stockholm:20260201T145010
 DTEND;TZID=Europe/Stockholm:20260201T154413
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17250888358@carlydergard
 DESCRIPTION:Notes:\n🪫\n\nPrivate:\nEgnahemsvägen helkropp. Ganska jobb
  igt pass men tog mig igenom!\n\n=== Strengthlog ===\nExporterat från Stre
@@ -3727,7 +3727,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Med-long run 19 km
 DTSTART;TZID=Europe/Stockholm:20260131T111757
 DTEND;TZID=Europe/Stockholm:20260131T125805
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17237097909@carlydergard
 DESCRIPTION:Private:\nMed-long run 19 km\, målfart 5:05–5:20 min/km. Dv
  s inte MP men inte heller slöjogg. Klarade det fint! Trodde passet skulle
@@ -3746,7 +3746,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Gen-aerobic 14 km
 DTSTART;TZID=Europe/Stockholm:20260129T182423
 DTEND;TZID=Europe/Stockholm:20260129T194756
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17219892060@carlydergard
 DESCRIPTION:Notes:\n🥶\n\nPrivate:\nGen-aerobic 14 km. Mål mellan 5:20-
  5:40min/km. Gick fint! Kändes lätt och piggt\, lite slitna fotleder i b
@@ -3763,7 +3763,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Recovery
 DTSTART;TZID=Europe/Stockholm:20260128T165948
 DTEND;TZID=Europe/Stockholm:20260128T173537
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17207136475@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nRecovery 6km\, Pfitzinger pass 2. M
  ålet är bara att dryga ut totalvolym\, kan vara riktigt lugnt. Kan  ocks
@@ -3777,7 +3777,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 6 km @LT
 DTSTART;TZID=Europe/Stockholm:20260126T171907
 DTEND;TZID=Europe/Stockholm:20260126T183216
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17184534599@carlydergard
 DESCRIPTION:Notes:\nPfitzinger 18/55 pass 1\n\nPrivate:\nPfitzinger 18/55 
  pass 1. 13 km varav 6 km @LT\, dvs mål ca 4:40min/km\, lite oklar form ju
@@ -3796,7 +3796,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light B
 DTSTART;TZID=Europe/Stockholm:20260125T173759
 DTEND;TZID=Europe/Stockholm:20260125T175707
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17175112113@carlydergard
 DESCRIPTION:Private:\nBaslyft light B. På Egnahemsvägen!\n\n=== Strength
  log ===\nExporterat från Strengthlog:\n\nBaslyft light: Baslyft light B\n
@@ -3810,7 +3810,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Kort långpass
 DTSTART;TZID=Europe/Stockholm:20260124T130249
 DTEND;TZID=Europe/Stockholm:20260124T142801
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17160777261@carlydergard
 DESCRIPTION:Notes:\n🌨️\n\nPrivate:\nLångpass. Kort\, så därför li
  te snabbare. Kändes typ som MP? \n\nFin dag med snöfall men inte så myc
@@ -3826,7 +3826,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260121T170436
 DTEND;TZID=Europe/Stockholm:20260121T173600
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17129074028@carlydergard
 DESCRIPTION:Notes:\n🥋\n\nPrivate:\nDistans\, eller easy B? Kändes inte
   så hårt förrän Aschebergsgatan!  Stressigt innan\, uppe i varv? Termi
@@ -3839,7 +3839,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Fartlek
 DTSTART;TZID=Europe/Stockholm:20260120T114039
 DTEND;TZID=Europe/Stockholm:20260120T121026
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17115953087@carlydergard
 DESCRIPTION:Private:\nFartlek. Ngra 400-ingar i 5kP och sen en km i 4:30mi
  n/km. Glömde lap:a flera gånger. \n\nAndra löpbandspasset på omnia. Ga
@@ -3852,7 +3852,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light A
 DTSTART;TZID=Europe/Stockholm:20260119T194026
 DTEND;TZID=Europe/Stockholm:20260119T201159
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17107057743@carlydergard
 DESCRIPTION:Private:\nBaslyft light B. Egnahemsvägen!\n\n=== Strengthlog 
  ===\nExporterat från Strengthlog:\n\nBaslyft light: Baslyft light A\nBän
@@ -3866,7 +3866,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260118T143337
 DTEND;TZID=Europe/Stockholm:20260118T163901
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17094694130@carlydergard
 DESCRIPTION:Private:\nLångpass. Citystrides-runda! Ganska kall och obekv
  äm i början men andra halvan av passet var skönare. Har typ aldrig sett
@@ -3882,7 +3882,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260117T110902
 DTEND;TZID=Europe/Stockholm:20260117T115634
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17079109611@carlydergard
 DESCRIPTION:Notes:\n🎂\n\nPrivate:\nDistans. Lugnt födelsedagspass! Gan
  ska töigt men mycket snö och is i ÄGB\, studntals svårsprunget trots t
@@ -3899,7 +3899,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x8’
 DTSTART;TZID=Europe/Stockholm:20260116T164530
 DTEND;TZID=Europe/Stockholm:20260116T171609
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17071148763@carlydergard
 DESCRIPTION:Notes:\nTre små (r)åttor\n\n🐀🐀🐀\n\nPrivate:\nNorsk 
  tröskel 3x8’. Första passet på Omnia Citygate. Bra avslut på första
@@ -3914,7 +3914,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light B
 DTSTART;TZID=Europe/Stockholm:20260115T202353
 DTEND;TZID=Europe/Stockholm:20260115T204552
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17062116889@carlydergard
 DESCRIPTION:Private:\n=== Strengthlog ===\nExporterat från Strengthlog:\n
  \nBaslyft light: Baslyft light B\nAxelpress med hantlar 8-8-7 reps\, 13.5-
@@ -3927,7 +3927,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260114T152436
 DTEND;TZID=Europe/Stockholm:20260114T160727
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17047678157@carlydergard
 DESCRIPTION:Private:\nDistans. Årets första runda utan dubbskor! Sista r
  undan innan nytt jobb på Skanska imorgon…\n\nStats:\nDistance: 6.95 km\
@@ -3940,7 +3940,7 @@ BEGIN:VEVENT
 SUMMARY:🎿 Öjersjö
 DTSTART;TZID=Europe/Stockholm:20260112T104524
 DTEND;TZID=Europe/Stockholm:20260112T122352
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17021424806@carlydergard
 DESCRIPTION:Notes:\nMed Anders Ydergard\n\n⛳️\n\nPrivate:\nÖjersjö l
  ängdskidor\, Partille golfklubb\, med pappa. Kul med nytt ställe! Bra sp
@@ -3965,7 +3965,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20260110T142516
 DTEND;TZID=Europe/Stockholm:20260110T163136
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-17002012482@carlydergard
 DESCRIPTION:Notes:\n❄️\n\nPrivate:\nLångpass. I träningsschemat stod
   det 26km men justerade planen till ”2h zon2” pga snö och upptrappnin
@@ -3980,7 +3980,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Fartlek
 DTSTART;TZID=Europe/Stockholm:20260109T115617
 DTEND;TZID=Europe/Stockholm:20260109T123647
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16988618373@carlydergard
 DESCRIPTION:Notes:\n❄️\n\nPrivate:\nFartlek. Anpassat efter underlaget
   (snö!). Fortf. Lite seg efter förkylning?\n\nStats:\nDistance: 7.06 km\
@@ -3993,7 +3993,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Egnahemsvägen helkropp
 DTSTART;TZID=Europe/Stockholm:20260108T175740
 DTEND;TZID=Europe/Stockholm:20260108T184730
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16981422259@carlydergard
 DESCRIPTION:Notes:\n🏋️‍♂️\n\nPrivate:\nUppstart efter långt ju
  llov. Man kan bli trött i brf-gymmet också! Fast synd att chins inte gå
@@ -4013,7 +4013,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260107T190019
 DTEND;TZID=Europe/Stockholm:20260107T193130
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16970884282@carlydergard
 DESCRIPTION:Notes:\nGoretti! 🌨️💨🤧\n\nPrivate:\nDistans. Ännu e
  n förkylning är historia! Fortfarande något snorig men kände att jag v
@@ -4039,7 +4039,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20260101T151510
 DTEND;TZID=Europe/Stockholm:20260101T160618
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16903782384@carlydergard
 DESCRIPTION:Notes:\n☃️\n\nPrivate:\nDistans. Djupsnö! ☃️\n\nÄren
  de-löpning: Hämtade Märtas choker-halsband hos Lovisa/Rosa samt köpte 
@@ -4054,7 +4054,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 2x4km @MP
 DTSTART;TZID=Europe/Stockholm:20251231T121501
 DTEND;TZID=Europe/Stockholm:20251231T131849
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16893311154@carlydergard
 DESCRIPTION:Notes:\nArkitekturkritik: LUMA-fabriken har Jan Lööf:ska kva
  liteter utöver det välkända lampprovningsrummet högst upp. Oväntat om
@@ -4075,7 +4075,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251230T172143
 DTEND;TZID=Europe/Stockholm:20251230T175806
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16885951844@carlydergard
 DESCRIPTION:Notes:\nArkitekturkritik: Förskolan Paletten i snö - Chef’
  s kiss!\n\nPrivate:\nDistans. Kollade in närområdet\, mycket jag inte se
@@ -4091,7 +4091,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20251227T160613
 DTEND;TZID=Europe/Stockholm:20251227T175151
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16856424954@carlydergard
 DESCRIPTION:Notes:\n🔦\n\nPrivate:\nLångpass. Gick ut ganska hårt pga 
  kallt! Sen lugnt genom Hagaparken pga mörker\, fick lysa med telefonen. H
@@ -4106,7 +4106,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 4x3’
 DTSTART;TZID=Europe/Stockholm:20251226T104112
 DTEND;TZID=Europe/Stockholm:20251226T111659
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16842618770@carlydergard
 DESCRIPTION:Notes:\nArkitekturkritik: Känns som nya Slussen tar ”gammal
   stil” längre än andra då bygget nu ser ut som Carlstens fästning? E
@@ -4129,7 +4129,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251224T103724
 DTEND;TZID=Europe/Stockholm:20251224T111636
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16827440623@carlydergard
 DESCRIPTION:Notes:\n🎅🏻\n\nPrivate:\nDistans. Julaftonspasset! Kallt 
  och halt men lugnt tempo. För kallt för zon2-träning? 🥶\n\nStats:\nD
@@ -4142,7 +4142,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x2km @MP
 DTSTART;TZID=Europe/Stockholm:20251223T103537
 DTEND;TZID=Europe/Stockholm:20251223T112741
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16818326238@carlydergard
 DESCRIPTION:Notes:\n❄️\n\nPrivate:\n3x2km @MP. Mål ca 4:55min/km. Gic
  k ok! \n\nMinusgrader\, ganska kallt på UV och vila. Kunde kört långär
@@ -4157,7 +4157,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251220T105718
 DTEND;TZID=Europe/Stockholm:20251220T114630
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16791791816@carlydergard
 DESCRIPTION:Notes:\n🎄\n\nPrivate:\nDistans. Tanken var långpass men ha
  nn/orkade inte. Fort seg från julfest i förrgår? \n\nNu lilljul!\n\nSta
@@ -4170,7 +4170,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light A
 DTSTART;TZID=Europe/Stockholm:20251218T113402
 DTEND;TZID=Europe/Stockholm:20251218T121026
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16775220475@carlydergard
 DESCRIPTION:Private:\nBaslyft light A. Sista lunchstyrkan på What! Och ka
  nske NW vasa…\n\n=== Strengthlog ===\nExporterat från Strengthlog:\n\nB
@@ -4185,7 +4185,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251217T121702
 DTEND;TZID=Europe/Stockholm:20251217T131813
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16766760515@carlydergard
 DESCRIPTION:Notes:\n🎁\n\nPrivate:\nDistans. Sista lunchpasset på what!
   Stopp för julklapp på slutet. \n\nDecembers 5e (!) soltimma i år i gbg
@@ -4199,7 +4199,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 10'+8'+6'+4'+2'
 DTSTART;TZID=Europe/Stockholm:20251216T113906
 DTEND;TZID=Europe/Stockholm:20251216T122051
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16756790704@carlydergard
 DESCRIPTION:Private:\nNorsk tröskel: 10'+8'+6'+4'+2'\, 2'jv. Svettigt! Me
  n bra med trappande kortare intervaller för att hålla puslen nedanför t
@@ -4211,7 +4211,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light B
 DTSTART;TZID=Europe/Stockholm:20251215T111505
 DTEND;TZID=Europe/Stockholm:20251215T114927
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16747443958@carlydergard
 DESCRIPTION:Private:\nBaslyft light B. Avslutade med tricepspushdowns och 
  bicepscurls i maskin.\n\nTydligt att chins går bättre men marklyft sämr
@@ -4227,7 +4227,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Långpass
 DTSTART;TZID=Europe/Stockholm:20251214T135030
 DTEND;TZID=Europe/Stockholm:20251214T155200
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16741397455@carlydergard
 DESCRIPTION:Notes:\n🚋✨\n\nPrivate:\nLångpass. Kändes konstigt nog l
  ättare än senaste 3 dagarnas sega distanspass? Ökade tom mot slutet. \n
@@ -4244,7 +4244,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251213T133432
 DTEND;TZID=Europe/Stockholm:20251213T142504
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16730828442@carlydergard
 DESCRIPTION:Notes:\n🇱🇨\n\nPrivate:\nDistans. Bli lite hungrig inför
   julbord på Tenan! \n\n🇱🇨\n\nStats:\nDistance: 7.84 km\nTime: 50:32
@@ -4257,7 +4257,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251212T142709
 DTEND;TZID=Europe/Stockholm:20251212T150651
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16722285732@carlydergard
 DESCRIPTION:Notes:\n☁️\n\nPrivate:\nDistans. Planen var eg 6x3’ men 
  blev lite sen lunch så kändes inte bra att pusha för hårt! Men 1km far
@@ -4271,7 +4271,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 Distans
 DTSTART;TZID=Europe/Stockholm:20251211T154952
 DTEND;TZID=Europe/Stockholm:20251211T163323
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16713974206@carlydergard
 DESCRIPTION:Private:\nDistans. Lugnt i mörkret och regnet!\n\nStats:\nDis
  tance: 7.06 km\nTime: 43:31\nAvg pace: 6:09 min/km\nAvg HR: 145 bpm\nEleva
@@ -4283,7 +4283,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light A
 DTSTART;TZID=Europe/Stockholm:20251210T123939
 DTEND;TZID=Europe/Stockholm:20251210T131501
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16702879680@carlydergard
 DESCRIPTION:Private:\nBaslyft light A\n\n=== Strengthlog ===\nExporterat f
  rån Strengthlog:\n\nBaslyft light: Baslyft light A\nBänkpress 10-5-5-5 r
@@ -4296,7 +4296,7 @@ BEGIN:VEVENT
 SUMMARY:🏃 3x3km @MP
 DTSTART;TZID=Europe/Stockholm:20251209T115128
 DTEND;TZID=Europe/Stockholm:20251209T125537
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16692989513@carlydergard
 DESCRIPTION:Notes:\n🌬️😖\n\nPrivate:\n3x3km @MP. För hårt! Borde 
  pacea mer efter där jag är än där jag vill vara… Dessutom motvind an
@@ -4309,7 +4309,7 @@ BEGIN:VEVENT
 SUMMARY:🏋️ Baslyft light B
 DTSTART;TZID=Europe/Stockholm:20251208T120220
 DTEND;TZID=Europe/Stockholm:20251208T122925
-DTSTAMP:20261208T122247Z
+DTSTAMP:20261208T135526Z
 UID:strava-16683201839@carlydergard
 DESCRIPTION:Private:\nBaslyft light B. 6 chins\, nåt slags pers!\n\n=== S
  trengthlog ===\nExporterat från Strengthlog:\n\nBaslyft light: Baslyft li
