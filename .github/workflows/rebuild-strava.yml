@@ -40,5 +40,6 @@ jobs:
   run-rebuild:
     needs: reset-export
     uses: ./.github/workflows/strava-run.yml
+    secrets: inherit
     permissions:
       contents: write
