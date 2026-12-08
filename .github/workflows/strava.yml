@@ -12,5 +12,6 @@ permissions:
 jobs:
   run-export:
     uses: ./.github/workflows/strava-run.yml
+    secrets: inherit
     permissions:
       contents: write
