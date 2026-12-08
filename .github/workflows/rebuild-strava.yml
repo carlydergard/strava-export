@@ -1,0 +1,44 @@
+name: Rebuild Strava Export
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: "Type REBUILD to delete the current export and rebuild it"
+        required: true
+        type: choice
+        options:
+          - "NO"
+          - "REBUILD"
+        default: "NO"
+
+permissions:
+  contents: write
+
+jobs:
+  reset-export:
+    if: inputs.confirmation == 'REBUILD'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: repository-data
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Delete existing export and checkpoint
+        run: |
+          git rm -f --ignore-unmatch activities.json progress.json
+          if git diff --cached --quiet; then
+            echo "No existing export files to delete."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Reset Strava export for full rebuild"
+            git push
+          fi
+
+  run-rebuild:
+    needs: reset-export
+    uses: ./.github/workflows/strava-run.yml
+    permissions:
+      contents: write
