@@ -66,9 +66,9 @@
     "photoUrl": null,
     "summaryPolyline": "",
     "hasMap": false,
-    "weightKg": null,
-    "weightSource": "missing",
-    "weightMeasurementCount": 0
+    "weightKg": 74.41,
+    "weightSource": "measured",
+    "weightMeasurementCount": 1
   },
   {
     "activityId": "21175197337",
