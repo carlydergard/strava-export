@@ -72,8 +72,8 @@
     "startLat": 57.89,
     "startLng": 11.59,
     "locationName": "Marstrand SE",
-    "weightKg": null,
-    "weightSource": "missing",
+    "weightKg": 75.045,
+    "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
   {
