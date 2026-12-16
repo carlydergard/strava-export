@@ -1,5 +1,76 @@
 [
   {
+    "activityId": "21368431006",
+    "activityName": "Afternoon Weight Training",
+    "startTimeLocal": "2026-12-16 17:45:28",
+    "startTimeGMT": "2026-12-16 16:45:28",
+    "type": "WeightTraining",
+    "sportType": "WeightTraining",
+    "workoutType": null,
+    "distance": 0.0,
+    "movingDuration": 1905,
+    "elapsedDuration": 1905,
+    "elevationGain": 0,
+    "averageSpeed": 0.0,
+    "averageHR": 107.1,
+    "maxHR": 151.0,
+    "sufferScore": 4.0,
+    "averageRunningCadenceInStepsPerMinute": null,
+    "publicDescription": null,
+    "privateNote": null,
+    "perceivedExertion": null,
+    "calories": 220.0,
+    "deviceName": "Garmin Forerunner 955",
+    "averageTemp": null,
+    "athleteCount": 1,
+    "laps": [
+      {
+        "id": 76215399788,
+        "resource_state": 2,
+        "name": "Lap 0",
+        "activity": {
+          "id": 21368431006,
+          "id_str": "21368431006",
+          "visibility": "everyone",
+          "resource_state": 1
+        },
+        "athlete": {
+          "id": 7377949,
+          "id_str": "7377949",
+          "resource_state": 1
+        },
+        "elapsed_time": 1905,
+        "moving_time": 1905,
+        "start_date": "2026-12-16T16:45:28Z",
+        "start_date_local": "2026-12-16T17:45:28Z",
+        "distance": 0.0,
+        "average_speed": 0.0,
+        "max_speed": 0.0,
+        "lap_index": 0,
+        "split": 0,
+        "start_index": 0,
+        "end_index": 1053,
+        "total_elevation_gain": 0,
+        "device_watts": false,
+        "average_heartrate": 107.1,
+        "max_heartrate": 151.0
+      }
+    ],
+    "flags": {
+      "commute": false,
+      "trainer": true,
+      "manual": false,
+      "private": false
+    },
+    "hasPhotos": false,
+    "photoUrl": null,
+    "summaryPolyline": "",
+    "hasMap": false,
+    "weightKg": 73.699,
+    "weightSource": "measured",
+    "weightMeasurementCount": 1
+  },
+  {
     "activityId": "21317097647",
     "activityName": "Rolig",
     "startTimeLocal": "2026-12-12 10:19:29",
