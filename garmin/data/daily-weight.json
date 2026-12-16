@@ -31609,7 +31609,13 @@
   },
   {
     "date": "2026-12-14",
-    "weightKg": 74.339,
+    "weightKg": 74.44,
+    "source": "averaged",
+    "measurementCount": 2
+  },
+  {
+    "date": "2026-12-15",
+    "weightKg": 74.099,
     "source": "measured",
     "measurementCount": 1
   }
