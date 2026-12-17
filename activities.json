@@ -1,7 +1,7 @@
 [
   {
     "activityId": "21368431006",
-    "activityName": "Afternoon Weight Training",
+    "activityName": "Överkropp",
     "startTimeLocal": "2026-12-16 17:45:28",
     "startTimeGMT": "2026-12-16 16:45:28",
     "type": "WeightTraining",
@@ -16,9 +16,9 @@
     "maxHR": 151.0,
     "sufferScore": 4.0,
     "averageRunningCadenceInStepsPerMinute": null,
-    "publicDescription": null,
-    "privateNote": null,
-    "perceivedExertion": null,
+    "publicDescription": "",
+    "privateNote": "Överkropp. Fortf hostig! Men dtyrka funkar iaf. Fortf inte bra i vänsterarmen, inga chins. Oklart vad det är? Märker det bara när jag ska göra chins och då känns det jättedåligt och ont?",
+    "perceivedExertion": 4.0,
     "calories": 220.0,
     "deviceName": "Garmin Forerunner 955",
     "averageTemp": null,
