@@ -66,9 +66,9 @@
     "photoUrl": null,
     "summaryPolyline": "",
     "hasMap": false,
-    "weightKg": 73.699,
-    "weightSource": "measured",
-    "weightMeasurementCount": 1
+    "weightKg": 74.079,
+    "weightSource": "averaged",
+    "weightMeasurementCount": 2
   },
   {
     "activityId": "21317097647",
