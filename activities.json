@@ -72,8 +72,8 @@
     "startLat": 57.69,
     "startLng": 11.97,
     "locationName": "Göteborg SE",
-    "weightKg": null,
-    "weightSource": "missing",
+    "weightKg": 75.278,
+    "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
   {
@@ -1577,8 +1577,8 @@
     "startLat": 57.69,
     "startLng": 11.97,
     "locationName": "Göteborg SE",
-    "weightKg": null,
-    "weightSource": "missing",
+    "weightKg": 75.294,
+    "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
   {
@@ -1648,8 +1648,8 @@
     "photoUrl": null,
     "summaryPolyline": "",
     "hasMap": false,
-    "weightKg": null,
-    "weightSource": "missing",
+    "weightKg": 75.311,
+    "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
   {
@@ -1725,8 +1725,8 @@
     "startLat": 57.69,
     "startLng": 11.97,
     "locationName": "Göteborg SE",
-    "weightKg": null,
-    "weightSource": "missing",
+    "weightKg": 75.327,
+    "weightSource": "interpolated",
     "weightMeasurementCount": 0
   },
   {
