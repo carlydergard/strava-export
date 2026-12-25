@@ -31636,5 +31636,47 @@
     "weightKg": 75.36,
     "source": "measured",
     "measurementCount": 1
+  },
+  {
+    "date": "2026-12-19",
+    "weightKg": 75.344,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-12-20",
+    "weightKg": 75.327,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-12-21",
+    "weightKg": 75.311,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-12-22",
+    "weightKg": 75.294,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-12-23",
+    "weightKg": 75.278,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-12-24",
+    "weightKg": 75.261,
+    "source": "interpolated",
+    "measurementCount": 0
+  },
+  {
+    "date": "2026-12-25",
+    "weightKg": 75.245,
+    "source": "averaged",
+    "measurementCount": 2
   }
 ]
